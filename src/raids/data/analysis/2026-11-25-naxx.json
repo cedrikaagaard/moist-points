@@ -76,7 +76,7 @@
     { "encounterId": 51111, "name": "Grobbulus", "notes": [ { "tone": "good", "text": "1:29, no deaths. All 7 Mutating Injections dispelled (Sixto 4, Skwisgaar 3), poison cloud hits at a fifth of the usual rate." } ] },
     { "encounterId": 51108, "name": "Gluth", "notes": [ { "tone": "good", "text": "0:59 (median 1:14), no deaths, 5 of 6 Frenzies tranquilized." } ] },
     { "encounterId": 51120, "name": "Thaddius", "notes": [
-      { "tone": "good", "text": "2:41 (median 3:50). The only death was Emanuelxxion at 2:37, to a Negative Charge from Clownbaby; Emanuelxxion was on the wrong side 4 times of the raid's 19." },
+      { "tone": "good", "text": "2:41 (median 3:50). The only death was Emanuelxxion at 2:37, to a Negative Charge; Emanuelxxion was on the wrong side 4 times of the raid's 19." },
       { "tone": "info", "text": "The log credits Utzemekanism with 712k, most likely including the fire mages' shared Ignite, which counts for its owner." }
     ] },
     { "encounterId": 51113, "name": "Instructor Razuvious", "notes": [ { "tone": "bad", "text": "1:53 (median 1:49), 3 deaths. Razuvious hit Sabrina with Unbalancing Strike at 0:10 and killed Snotspat with melee at 1:12, so he got off the Understudies at least twice. Yulefuel died to Disrupting Shout at 0:27." } ] },

@@ -6,6 +6,11 @@ export const REPO_URL = "https://github.com/cedrikaagaard/moist-points";
 
 export const CHANGELOG = [
   {
+    version: "2.6.35",
+    date: "2026-11-28",
+    changes: ["Personal reviews for 25 Nov (Naxxramas) and 27 Nov (Ahn'Qiraj, Blackwing Lair, Molten Core)."],
+  },
+  {
     version: "2.6.34",
     date: "2026-11-28",
     changes: ["Raids from 16 to 27 Nov are in. AI analyses for 17 Nov (Zul'Gurub, Onyxia), 18 Nov (Naxxramas), 20 Nov (Ahn'Qiraj, Blackwing Lair, Molten Core), 25 Nov (Naxxramas) and 27 Nov (Ahn'Qiraj, Blackwing Lair, Molten Core). The Monday Molten Core runs on 16 and 23 Nov count as PUG raids."],
