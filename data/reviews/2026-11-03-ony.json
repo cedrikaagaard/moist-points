@@ -103,16 +103,16 @@
    "stats": {
     "class": "Paladin",
     "role": "healer",
-    "avgParse": null,
-    "ownAvgParseBefore": 78,
-    "raidMedianParse": null,
+    "avgParse": 80,
+    "ownAvgParseBefore": null,
+    "raidMedianParse": 50,
     "bosses": [
      {
       "id": 51084,
       "name": "Onyxia",
-      "parse": null,
-      "own": 28,
-      "best": 28,
+      "parse": 80,
+      "own": null,
+      "best": null,
       "perSec": 229,
       "rank": "1/8 healers",
       "healShare": 21,
@@ -237,16 +237,16 @@
    "stats": {
     "class": "Paladin",
     "role": "healer",
-    "avgParse": null,
-    "ownAvgParseBefore": 72,
-    "raidMedianParse": null,
+    "avgParse": 50,
+    "ownAvgParseBefore": null,
+    "raidMedianParse": 50,
     "bosses": [
      {
       "id": 51084,
       "name": "Onyxia",
-      "parse": null,
-      "own": 43,
-      "best": 43,
+      "parse": 50,
+      "own": null,
+      "best": null,
       "perSec": 165,
       "rank": "4/8 healers",
       "healShare": 15,
@@ -363,14 +363,14 @@
    "stats": {
     "class": "Priest",
     "role": "healer",
-    "avgParse": null,
-    "ownAvgParseBefore": 73,
-    "raidMedianParse": null,
+    "avgParse": 62,
+    "ownAvgParseBefore": null,
+    "raidMedianParse": 50,
     "bosses": [
      {
       "id": 51084,
       "name": "Onyxia",
-      "parse": null,
+      "parse": 62,
       "own": null,
       "best": null,
       "perSec": 181,
@@ -559,7 +559,7 @@
     "class": "Mage",
     "role": "dps",
     "avgParse": 53,
-    "ownAvgParseBefore": null,
+    "ownAvgParseBefore": 42,
     "raidMedianParse": 87,
     "bosses": [
      {
@@ -686,8 +686,8 @@
     "class": "Priest",
     "role": "healer",
     "avgParse": null,
-    "ownAvgParseBefore": 69,
-    "raidMedianParse": null,
+    "ownAvgParseBefore": null,
+    "raidMedianParse": 50,
     "bosses": [
      {
       "id": 51084,
@@ -749,16 +749,16 @@
    "stats": {
     "class": "Priest",
     "role": "healer",
-    "avgParse": null,
-    "ownAvgParseBefore": 69,
-    "raidMedianParse": null,
+    "avgParse": 68,
+    "ownAvgParseBefore": null,
+    "raidMedianParse": 50,
     "bosses": [
      {
       "id": 51084,
       "name": "Onyxia",
-      "parse": null,
-      "own": 55,
-      "best": 77,
+      "parse": 68,
+      "own": null,
+      "best": null,
       "perSec": 194,
       "rank": "2/8 healers",
       "healShare": 18,
@@ -961,14 +961,14 @@
    "stats": {
     "class": "Druid",
     "role": "healer",
-    "avgParse": null,
+    "avgParse": 40,
     "ownAvgParseBefore": null,
-    "raidMedianParse": null,
+    "raidMedianParse": 50,
     "bosses": [
      {
       "id": 51084,
       "name": "Onyxia",
-      "parse": null,
+      "parse": 40,
       "own": null,
       "best": null,
       "perSec": 116,
@@ -1026,16 +1026,16 @@
    "stats": {
     "class": "Priest",
     "role": "healer",
-    "avgParse": null,
-    "ownAvgParseBefore": 20,
-    "raidMedianParse": null,
+    "avgParse": 21,
+    "ownAvgParseBefore": null,
+    "raidMedianParse": 50,
     "bosses": [
      {
       "id": 51084,
       "name": "Onyxia",
-      "parse": null,
-      "own": 20,
-      "best": 20,
+      "parse": 21,
+      "own": null,
+      "best": null,
       "perSec": 111,
       "rank": "6/8 healers",
       "healShare": 10,
@@ -1156,14 +1156,14 @@
    "stats": {
     "class": "Priest",
     "role": "healer",
-    "avgParse": null,
+    "avgParse": 7,
     "ownAvgParseBefore": null,
-    "raidMedianParse": null,
+    "raidMedianParse": 50,
     "bosses": [
      {
       "id": 51084,
       "name": "Onyxia",
-      "parse": null,
+      "parse": 7,
       "own": null,
       "best": null,
       "perSec": 64,
@@ -1221,7 +1221,7 @@
     "class": "Warrior",
     "role": "dps",
     "avgParse": 82,
-    "ownAvgParseBefore": 50,
+    "ownAvgParseBefore": 52,
     "raidMedianParse": 87,
     "bosses": [
      {
@@ -1350,7 +1350,7 @@
     "class": "Mage",
     "role": "dps",
     "avgParse": 92,
-    "ownAvgParseBefore": null,
+    "ownAvgParseBefore": 86,
     "raidMedianParse": 87,
     "bosses": [
      {
@@ -1484,7 +1484,7 @@
     "class": "Rogue",
     "role": "dps",
     "avgParse": 91,
-    "ownAvgParseBefore": 57,
+    "ownAvgParseBefore": 35,
     "raidMedianParse": 87,
     "bosses": [
      {

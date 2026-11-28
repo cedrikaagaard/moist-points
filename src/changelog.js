@@ -6,6 +6,11 @@ export const REPO_URL = "https://github.com/cedrikaagaard/moist-points";
 
 export const CHANGELOG = [
   {
+    version: "2.6.38",
+    date: "2026-11-28",
+    changes: ["Healer parses are now ranked on healing. Warcraft Logs ranks healers on their damage unless asked otherwise, so every healer parse on the site so far was a damage parse. Raids from mid November on already have the new parses; older raids show no healer parse until they're filled in over the coming days. Main role (for best parse and average) now follows the role you played most, not the role you parsed in most."],
+  },
+  {
     version: "2.6.37",
     date: "2026-11-28",
     changes: ["Personal reviews for 17 Nov (Zul'Gurub, Onyxia) and 18 Nov (Naxxramas). Every guild raid from 17 to 27 Nov now has an analysis and reviews."],

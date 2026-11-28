@@ -49,7 +49,13 @@ for (const job of jobs) {
     data = (await gql(q, { code: job.code, ids: job.kills })).reportData.report.rankings;
   } catch (e) {
     if (!transient(e)) throw e;
-    // Same fallback as fetch.mjs: one kill at a time; skip the log if any kill keeps failing.
+    // "No database points" is Warcraft Logs' separate rankings limit: asking kill by kill
+    // only spends more of it, so stop and come back later.
+    if (/database points/.test(e.message)) {
+      console.log(`${done} done, ${jobs.length - done} left; rankings limit reached, try again later`);
+      process.exit(75);
+    }
+    // 5xx: same fallback as fetch.mjs, one kill at a time; skip the log if any kill keeps failing.
     const parts = [];
     try {
       for (const id of job.kills) parts.push(...((await gql(q, { code: job.code, ids: [id] })).reportData.report.rankings?.data || []));

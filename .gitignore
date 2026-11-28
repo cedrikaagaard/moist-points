@@ -27,3 +27,4 @@ data/fair-cache/
 # raw combat logs (rawlog.mjs input)
 WoWCombatLog*.txt
 parses-*.png
+data/healer-backfill.log

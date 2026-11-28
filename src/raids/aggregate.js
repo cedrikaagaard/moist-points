@@ -38,20 +38,26 @@ export function aggregate(nights) {
     return p;
   };
 
-  // Main role per player: the role they parse in most often (ties go to the most recent).
+  // Main role per player: the role they played on most raids (from the log; ties go to
+  // the most recent), or, for anyone without one, the role they parse in most often.
   // Best parse and parse average only count main-role parses, so an off-spec night
   // (a healer grey-logging as dps) doesn't become their headline parse.
-  const roleCount = {};
-  for (const n of nights) for (const b of n.bosses) for (const pr of b.parses || []) {
-    const c = (roleCount[pr.player] ||= {});
-    c[pr.role] = (c[pr.role] || 0) + 1;
-    c._last = pr.role;
+  const count = (into, name, role) => {
+    if (!role) return;
+    const c = (into[name] ||= {});
+    c[role] = (c[role] || 0) + 1;
+    c._last = role;
+  };
+  const playedCount = {};
+  const parseCount = {};
+  for (const n of nights) {
+    for (const r of n.raiders) count(playedCount, r.name, r.role);
+    for (const b of n.bosses) for (const pr of b.parses || []) count(parseCount, pr.player, pr.role);
   }
+  const top = (c) => Object.keys(c).filter((r) => r !== "_last").reduce((a, r) => (c[r] > c[a] || (c[r] === c[a] && r === c._last) ? r : a));
   const mainRole = {};
-  for (const [name, c] of Object.entries(roleCount)) {
-    const roles = Object.keys(c).filter((r) => r !== "_last");
-    mainRole[name] = roles.reduce((a, r) => (c[r] > c[a] || (c[r] === c[a] && r === c._last) ? r : a));
-  }
+  for (const [name, c] of Object.entries(parseCount)) mainRole[name] = top(c);
+  for (const [name, c] of Object.entries(playedCount)) mainRole[name] = top(c);
   const isMain = (pr) => pr.role === mainRole[pr.player];
 
   for (const n of nights) {
