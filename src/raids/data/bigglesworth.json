@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-28",
  "kills": [
+  {
+   "date": "2026-11-25",
+   "killer": "Eduard",
+   "class": "Warrior",
+   "with": "Melee",
+   "pet": null,
+   "night": "2026-11-25-naxx"
+  },
+  {
+   "date": "2026-11-18",
+   "killer": "Thornhild",
+   "class": "Warrior",
+   "with": "Melee",
+   "pet": null,
+   "night": "2026-11-18-naxx"
+  },
   {
    "date": "2026-11-11",
    "killer": "Eduard",
