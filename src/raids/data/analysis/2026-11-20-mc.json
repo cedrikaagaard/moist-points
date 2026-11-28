@@ -74,7 +74,7 @@
       { "tone": "good", "text": "1:10 (median 1:08), no deaths. Tochopolvo top at 72k." }
     ] },
     { "encounterId": 50672, "name": "Ragnaros", "notes": [
-      { "tone": "info", "text": "1:14 (median 1:08), 3 deaths: Skoomael to Elemental Fire at 0:31, Émpala to a Flame of Ragnaros' Lava at 0:40, Tochopolvo to Ragnaros' melee at 0:52. Macharius took 59 Elemental Fires and Eriathwen 31." }
+      { "tone": "info", "text": "1:14 (median 1:08), 3 deaths: Skoomael to Elemental Fire at 0:31, Émpala to lava at 0:40, Tochopolvo to Ragnaros' melee at 0:52. Macharius took 59 Elemental Fires and Eriathwen 31." }
     ] }
   ]
 }

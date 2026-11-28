@@ -1,0 +1,8672 @@
+{
+ "night": "2026-11-20-mc",
+ "zones": [
+  "Molten Core"
+ ],
+ "zoneIds": [
+  2000
+ ],
+ "date": "2026-11-20",
+ "durationMin": 54,
+ "raiders": 38,
+ "icons": {
+  "Elixir of the Mongoose": "inv_potion_32.jpg",
+  "Elixir of the Giants": "inv_potion_61.jpg",
+  "Spirit of Zanza": "inv_potion_30.jpg",
+  "Mighty Troll's Blood Elixir": "inv_potion_80.jpg",
+  "Elixir of Fortitude": "inv_potion_43.jpg",
+  "Greater Armor": "inv_potion_86.jpg",
+  "Gordok Green Grog": "inv_drink_03.jpg",
+  "Fengus' Ferocity": "spell_nature_undyingstrength.jpg",
+  "Greater Arcane Elixir": "inv_potion_25.jpg",
+  "Mol'dar's Moxie": "spell_nature_massteleport.jpg",
+  "Slip'kik's Savvy": "spell_holy_lesserheal02.jpg",
+  "Rallying Cry of the Dragonslayer": "inv_misc_head_dragon_01.jpg",
+  "Spirit of Zandalar": "ability_creature_poison_05.jpg",
+  "Frost Power": "inv_potion_03.jpg",
+  "Kreeg's Stout Beatdown": "inv_drink_05.jpg",
+  "Winterfall Firewater": "inv_potion_92.jpg",
+  "Blessed Sunfruit Juice": "spell_holy_layonhands.jpg",
+  "Sayge's Dark Fortune of Resistance": "inv_misc_orb_02.jpg",
+  "Blessed Sunfruit": "spell_holy_devotion.jpg",
+  "Rage of Ages": "spell_nature_strength.jpg",
+  "Sayge's Dark Fortune of Damage": "inv_misc_orb_02.jpg",
+  "Swiftness of Zanza": "inv_potion_31.jpg",
+  "Strike of the Scorpok": "spell_nature_forceofnature.jpg",
+  "Increased Agility": "inv_gauntlets_19.jpg",
+  "Elixir of Brute Force": "inv_potion_59.jpg",
+  "Flask of the Titans": "inv_potion_62.jpg",
+  "Mageblood Elixir": "inv_potion_45.jpg",
+  "Well Fed": "spell_misc_food.jpg",
+  "Juju Power": "inv_misc_monsterscales_11.jpg"
+ },
+ "players": {
+  "Alanakos": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 74,
+    "ownAvgParseBefore": 64,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 74,
+      "own": 75,
+      "best": 95,
+      "perSec": 870,
+      "rank": "6/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 86,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 71,
+      "own": 82,
+      "best": 96,
+      "perSec": 839,
+      "rank": "4/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 77,
+      "own": 75,
+      "best": 95,
+      "perSec": 921,
+      "rank": "6/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 79,
+      "own": 84,
+      "best": 96,
+      "perSec": 855,
+      "rank": "2/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 78,
+      "own": 83,
+      "best": 96,
+      "perSec": 608,
+      "rank": "4/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 67,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 85,
+      "own": 90,
+      "best": 99,
+      "perSec": 1231,
+      "rank": "1/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 51,
+      "own": 72,
+      "best": 93,
+      "perSec": 570,
+      "rank": "6/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 77,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 83,
+      "own": 80,
+      "best": 96,
+      "perSec": 1135,
+      "rank": "2/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 62,
+      "own": 70,
+      "best": 87,
+      "perSec": 663,
+      "rank": "6/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 81,
+      "own": 87,
+      "best": 96,
+      "perSec": 875,
+      "rank": "4/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:19",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 4,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 11/11"
+      ],
+      "food": [
+       "Well Fed 11/11"
+      ],
+      "juju": [
+       "Juju Power 11/11"
+      ],
+      "drink": [
+       "Winterfall Firewater 11/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Limited Invulnerability Potion": 2,
+     "raid debuff: Sunder Armor": 102
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.103Z",
+    "grade": "B+",
+    "verdict": "First on Shazzrah, second on Garr and Golemagg",
+    "summary": "First on Shazzrah (1231/s), second on Garr and Golemagg, fourth on Magmadar, Geddon and Ragnaros. Average 74 against your usual 64. Killed by a Core Hound at 1:19 of the Magmadar wipe. Seven Rain of Fire hits on Gehennas and five Lava Burst hits.",
+    "good": [
+     {
+      "title": "Shazzrah",
+      "text": "First, parse 85.",
+      "boss": 50667
+     },
+     {
+      "title": "Golemagg",
+      "text": "Second, 1135/s.",
+      "boss": 50670
+     }
+    ],
+    "fix": [
+     {
+      "title": "Gehennas",
+      "impact": "low",
+      "boss": 50665,
+      "text": "Seven Rain of Fire hits."
+     },
+     {
+      "title": "Sulfuron",
+      "impact": "low",
+      "boss": 50669,
+      "text": "Sixth, parse 51."
+     }
+    ],
+    "bosses": {
+     "50667": {
+      "tone": "good",
+      "text": "First."
+     }
+    }
+   }
+  },
+  "Amima": {
+   "stats": {
+    "class": "Paladin",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 69,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 241,
+      "rank": "9/10 healers",
+      "healShare": 8,
+      "overheal": 64,
+      "active": 100,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 205,
+      "rank": "5/11 healers",
+      "healShare": 9,
+      "overheal": 68,
+      "active": 86,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": 90,
+      "best": 90,
+      "perSec": 324,
+      "rank": "6/11 healers",
+      "healShare": 9,
+      "overheal": 55,
+      "active": 100,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 235,
+      "rank": "2/11 healers",
+      "healShare": 16,
+      "overheal": 67,
+      "active": 100,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": 90,
+      "best": 90,
+      "perSec": 249,
+      "rank": "5/11 healers",
+      "healShare": 10,
+      "overheal": 58,
+      "active": 94,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 90,
+      "best": 90,
+      "perSec": 0,
+      "rank": "11/11 healers",
+      "healShare": 0,
+      "overheal": null,
+      "active": 47,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 60,
+      "best": 60,
+      "perSec": 185,
+      "rank": "3/11 healers",
+      "healShare": 16,
+      "overheal": 69,
+      "active": 86,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 313,
+      "rank": "4/11 healers",
+      "healShare": 10,
+      "overheal": 60,
+      "active": 100,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 362,
+      "rank": "7/11 healers",
+      "healShare": 9,
+      "overheal": 49,
+      "active": 100,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 253,
+      "rank": "5/11 healers",
+      "healShare": 9,
+      "overheal": 52,
+      "active": 93,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0.7,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 8/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Blessing of Protection": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B+",
+    "verdict": "129 dispels, second healer on Garr",
+    "summary": "129 dispels, second in the raid: 69 Incite Flames and 27 Ancient Dreads. Second of the healers on Garr (16%), third on Sulfuron. No healing logged on Shazzrah. No deaths.",
+    "good": [
+     {
+      "title": "Dispels",
+      "text": "129, 69 Incite Flames."
+     },
+     {
+      "title": "Garr",
+      "text": "Second of the healers.",
+      "boss": 50666
+     }
+    ],
+    "fix": [
+     {
+      "title": "Shazzrah",
+      "impact": "medium",
+      "boss": 50667,
+      "text": "No healing in the log."
+     }
+    ],
+    "bosses": {
+     "50666": {
+      "tone": "good",
+      "text": "Second of the healers."
+     }
+    }
+   }
+  },
+  "Aranthir": {
+   "stats": {
+    "class": "Paladin",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 74,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 310,
+      "rank": "5/10 healers",
+      "healShare": 10,
+      "overheal": 47,
+      "active": 85,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 130,
+      "rank": "9/11 healers",
+      "healShare": 6,
+      "overheal": null,
+      "active": 79,
+      "activeMedian": 72,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 266,
+      "rank": "7/11 healers",
+      "healShare": 8,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 181,
+      "rank": "4/11 healers",
+      "healShare": 12,
+      "overheal": 70,
+      "active": 100,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 52,
+      "rank": "10/11 healers",
+      "healShare": 2,
+      "overheal": null,
+      "active": 75,
+      "activeMedian": 75,
+      "deaths": 1
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 90,
+      "best": 90,
+      "perSec": 265,
+      "rank": "9/11 healers",
+      "healShare": 5,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 60,
+      "best": 60,
+      "perSec": 97,
+      "rank": "5/11 healers",
+      "healShare": 8,
+      "overheal": null,
+      "active": 66,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 285,
+      "rank": "6/11 healers",
+      "healShare": 9,
+      "overheal": 45,
+      "active": 86,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 363,
+      "rank": "6/11 healers",
+      "healShare": 9,
+      "overheal": 34,
+      "active": 100,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 237,
+      "rank": "6/11 healers",
+      "healShare": 9,
+      "overheal": 53,
+      "active": 95,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "0:54",
+      "by": "Divine Intervention",
+      "killer": "Aranthir"
+     },
+     {
+      "boss": "Baron Geddon",
+      "id": 50668,
+      "pull": "1 (kill)",
+      "at": "0:21",
+      "by": "Falling",
+      "killer": "Environment"
+     }
+    ],
+    "consumes": {
+     "perPull": 0.2,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 2/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Lay on Hands": 2,
+     "utility: Divine Intervention": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Sayge's Dark Fortune of Resistance"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Sayge's Dark Fortune of Resistance"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "C",
+    "verdict": "48 dispels, died twice",
+    "summary": "48 dispels, 27 Incite Flames. Fourth of the healers on Garr. Used Divine Intervention on the Magmadar wipe, and on Geddon you were a Living Bomb and died to falling damage at 0:21. Tenth on Geddon's healing.",
+    "good": [
+     {
+      "title": "Dispels",
+      "text": "48."
+     },
+     {
+      "title": "Garr",
+      "text": "Fourth of the healers.",
+      "boss": 50666
+     }
+    ],
+    "fix": [
+     {
+      "title": "Geddon",
+      "impact": "medium",
+      "boss": 50668,
+      "text": "Died to falling damage at 0:21 as a Living Bomb."
+     }
+    ],
+    "bosses": {
+     "50668": {
+      "tone": "bad",
+      "text": "Died at 0:21."
+     }
+    }
+   }
+  },
+  "Aurill": {
+   "stats": {
+    "class": "Mage",
+    "role": "dps",
+    "avgParse": 60,
+    "ownAvgParseBefore": 60,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 61,
+      "own": null,
+      "best": null,
+      "perSec": 233,
+      "rank": "17/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 87,
+      "own": null,
+      "best": null,
+      "perSec": 551,
+      "rank": "12/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 53,
+      "own": null,
+      "best": null,
+      "perSec": 232,
+      "rank": "19/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 74,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 76,
+      "own": null,
+      "best": null,
+      "perSec": 533,
+      "rank": "13/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 75,
+      "own": null,
+      "best": null,
+      "perSec": 488,
+      "rank": "9/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 31,
+      "own": null,
+      "best": null,
+      "perSec": 87,
+      "rank": "23/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 29,
+      "own": null,
+      "best": null,
+      "perSec": 318,
+      "rank": "17/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 54,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 67,
+      "own": null,
+      "best": null,
+      "perSec": 481,
+      "rank": "17/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 93,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 28,
+      "own": null,
+      "best": null,
+      "perSec": 169,
+      "rank": "21/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 87,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 88,
+      "own": null,
+      "best": null,
+      "perSec": 599,
+      "rank": "10/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "0:09",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 2,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 11/11",
+       "Greater Arcane Elixir 11/11"
+      ]
+     }
+    },
+    "used": {
+     "explosive: Goblin Sapper Charge": 2,
+     "explosive: Ez-Thro Dynamite": 1,
+     "potion: Limited Invulnerability Potion": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "C+",
+    "verdict": "32 decurses, first death of the Magmadar wipe",
+    "summary": "32 curses removed: 13 Ancient Hysterias, 9 Lucifron's, 7 Shazzrah's. 88 on Ragnaros. Killed by a Core Hound nine seconds into the Magmadar wipe, the first death. Majordomo (21st, 28) and Sulfuron (17th, 29) were weak.",
+    "good": [
+     {
+      "title": "Decurses",
+      "text": "32, 9 on Lucifron and 7 on Shazzrah."
+     },
+     {
+      "title": "Ragnaros",
+      "text": "Tenth, parse 88.",
+      "boss": 50672
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "medium",
+      "boss": 50664,
+      "text": "Killed by a Core Hound at 0:09 of the wipe."
+     },
+     {
+      "title": "Majordomo",
+      "impact": "low",
+      "boss": 50671,
+      "text": "21st of 22."
+     }
+    ],
+    "bosses": {
+     "50663": {
+      "tone": "good",
+      "text": "9 curses removed."
+     }
+    }
+   }
+  },
+  "Birkler": {
+   "stats": {
+    "class": "Warrior",
+    "role": "tank",
+    "avgParse": 63,
+    "ownAvgParseBefore": 69,
+    "raidMedianParse": 59,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 50,
+      "own": 64,
+      "best": 91,
+      "perSec": 607,
+      "rank": "7/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 84,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 73,
+      "own": 68,
+      "best": 92,
+      "perSec": 853,
+      "rank": "3/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 82,
+      "own": 49,
+      "best": 93,
+      "perSec": 1036,
+      "rank": "4/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 69,
+      "own": 54,
+      "best": 87,
+      "perSec": 743,
+      "rank": "6/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 92,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 63,
+      "own": 70,
+      "best": 90,
+      "perSec": 490,
+      "rank": "8/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 72,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 36,
+      "own": 59,
+      "best": 93,
+      "perSec": 488,
+      "rank": "14/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 80,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 46,
+      "own": 56,
+      "best": 86,
+      "perSec": 541,
+      "rank": "8/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 87,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 54,
+      "own": 67,
+      "best": 96,
+      "perSec": 719,
+      "rank": "8/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 73,
+      "own": 57,
+      "best": 88,
+      "perSec": 776,
+      "rank": "4/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 82,
+      "own": 66,
+      "best": 85,
+      "perSec": 891,
+      "rank": "3/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 96,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:10",
+      "by": "Serrated Bite",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 2.2,
+     "roleMedian": 2.2,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 10/11"
+      ],
+      "food": [
+       "Well Fed 9/11"
+      ],
+      "drink": [
+       "Gordok Green Grog 5/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Challenging Shout": 1,
+     "potion: Limited Invulnerability Potion": 1,
+     "raid debuff: Sunder Armor": 38,
+     "raid debuff: Demoralizing Shout": 8
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B-",
+    "verdict": "Third on Ragnaros, fourth on Gehennas and Majordomo",
+    "summary": "In the damage table this raid: third on Magmadar and Ragnaros, fourth on Gehennas and Majordomo. Average 63. A Core Hound's Serrated Bite killed you at 1:10 of the Magmadar wipe. Shazzrah (14th, 36) was weak.",
+    "good": [
+     {
+      "title": "Ragnaros",
+      "text": "Third, parse 82.",
+      "boss": 50672
+     },
+     {
+      "title": "Gehennas",
+      "text": "Fourth, parse 82.",
+      "boss": 50665
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "medium",
+      "boss": 50664,
+      "text": "Killed by a Core Hound at 1:10 of the wipe."
+     },
+     {
+      "title": "Shazzrah",
+      "impact": "low",
+      "boss": 50667,
+      "text": "14th, parse 36."
+     }
+    ],
+    "bosses": {
+     "50672": {
+      "tone": "good",
+      "text": "Third."
+     }
+    }
+   }
+  },
+  "Daga": {
+   "stats": {
+    "class": "Rogue",
+    "role": "dps",
+    "avgParse": 83,
+    "ownAvgParseBefore": 70,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 96,
+      "own": null,
+      "best": null,
+      "perSec": 1227,
+      "rank": "1/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 91,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 80,
+      "own": null,
+      "best": null,
+      "perSec": 721,
+      "rank": "8/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 89,
+      "activeMedian": 94,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 91,
+      "own": null,
+      "best": null,
+      "perSec": 1092,
+      "rank": "3/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 85,
+      "own": null,
+      "best": null,
+      "perSec": 790,
+      "rank": "4/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 71,
+      "own": null,
+      "best": null,
+      "perSec": 505,
+      "rank": "6/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 65,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 88,
+      "own": null,
+      "best": null,
+      "perSec": 964,
+      "rank": "6/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 74,
+      "own": null,
+      "best": null,
+      "perSec": 667,
+      "rank": "2/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 82,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 78,
+      "own": null,
+      "best": null,
+      "perSec": 763,
+      "rank": "6/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 86,
+      "own": null,
+      "best": null,
+      "perSec": 730,
+      "rank": "5/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 83,
+      "own": null,
+      "best": null,
+      "perSec": 723,
+      "rank": "6/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 74,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 2.4,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 11/11",
+       "Elixir of the Giants 9/11"
+      ],
+      "juju": [
+       "Juju Power 2/11"
+      ],
+      "drink": [
+       "Winterfall Firewater 2/11"
+      ],
+      "food": [
+       "Increased Agility 2/11"
+      ]
+     }
+    },
+    "used": {
+     "explosive: Goblin Sapper Charge": 1,
+     "potion: Thistle Tea": 5,
+     "potion: Free Action Potion": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "A-",
+    "verdict": "First on Lucifron, second on Sulfuron, no deaths",
+    "summary": "First on Lucifron (1227/s, parse 96), second on Sulfuron, third on Gehennas (91), fourth on Garr. Average 83 against your usual 70. Kicked a Dark Mending. Survived the Magmadar wipe.",
+    "good": [
+     {
+      "title": "Lucifron",
+      "text": "First, parse 96.",
+      "boss": 50663
+     },
+     {
+      "title": "Magmadar wipe",
+      "text": "One of the few who lived.",
+      "boss": 50664
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "low",
+      "boss": 50664,
+      "text": "Eight Lava Bomb fire hits on the kill."
+     }
+    ],
+    "bosses": {
+     "50663": {
+      "tone": "good",
+      "text": "First, parse 96."
+     }
+    }
+   }
+  },
+  "Ennabelle": {
+   "stats": {
+    "class": "Mage",
+    "role": "dps",
+    "avgParse": 0,
+    "ownAvgParseBefore": 42,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 0,
+      "own": 31,
+      "best": 89,
+      "perSec": 0,
+      "rank": "23/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 0,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 0,
+      "own": 65,
+      "best": 72,
+      "perSec": 0,
+      "rank": "26/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 0,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 0,
+      "own": 23,
+      "best": 85,
+      "perSec": 0,
+      "rank": "23/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 0,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 0,
+      "own": 45,
+      "best": 51,
+      "perSec": 0,
+      "rank": "23/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 0,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 0,
+      "own": 57,
+      "best": 65,
+      "perSec": 0,
+      "rank": "24/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 3,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 0,
+      "own": 85,
+      "best": 85,
+      "perSec": 0,
+      "rank": "25/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 0,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "0:48",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {}
+    },
+    "used": {},
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": null
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": null
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "F",
+    "verdict": "No damage on six bosses, then gone",
+    "summary": "No damage in the log on Lucifron, Magmadar, Gehennas, Garr, Geddon or Shazzrah, then not in the log for the rest. Died to a Core Hound on trash and on the Magmadar wipe. Caught in three Living Bombs on Geddon.",
+    "good": [
+     {
+      "title": "Present",
+      "text": "In the raid for six bosses."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Damage",
+      "impact": "high",
+      "text": "Nothing in the log on any boss."
+     },
+     {
+      "title": "Geddon",
+      "impact": "medium",
+      "boss": 50668,
+      "text": "Caught in three Living Bombs."
+     }
+    ],
+    "bosses": {
+     "50668": {
+      "tone": "bad",
+      "text": "Three Living Bomb hits."
+     }
+    }
+   }
+  },
+  "Eriathwen": {
+   "stats": {
+    "class": "Warrior",
+    "role": "tank",
+    "avgParse": 54,
+    "ownAvgParseBefore": 72,
+    "raidMedianParse": 59,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 61,
+      "own": 70,
+      "best": 82,
+      "perSec": 449,
+      "rank": "2/4 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 88,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 46,
+      "own": 53,
+      "best": 53,
+      "perSec": 408,
+      "rank": "1/1 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 79,
+      "own": 79,
+      "best": 84,
+      "perSec": 626,
+      "rank": "2/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 65,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 75,
+      "own": 78,
+      "best": 93,
+      "perSec": 426,
+      "rank": "1/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 22,
+      "own": 89,
+      "best": 89,
+      "perSec": 175,
+      "rank": "2/2 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 51,
+      "own": 60,
+      "best": 73,
+      "perSec": 629,
+      "rank": "10/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 43,
+      "own": 73,
+      "best": 76,
+      "perSec": 246,
+      "rank": "2/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 84,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 52,
+      "own": 81,
+      "best": 86,
+      "perSec": 348,
+      "rank": "3/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 62,
+      "own": 81,
+      "best": 85,
+      "perSec": 322,
+      "rank": "2/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 86,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 52,
+      "own": 80,
+      "best": 84,
+      "perSec": 328,
+      "rank": "2/2 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 5.2,
+     "roleMedian": 2.2,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 11/11",
+       "Elixir of Fortitude 11/11",
+       "Elixir of Brute Force 11/11"
+      ],
+      "food": [
+       "Well Fed 7/11"
+      ],
+      "drink": [
+       "Gordok Green Grog 6/11"
+      ],
+      "flask": [
+       "Flask of the Titans 11/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Challenging Shout": 1,
+     "potion: Rage Potion": 5,
+     "potion: Free Action Potion": 1,
+     "raid debuff: Sunder Armor": 349,
+     "raid debuff: Demoralizing Shout": 30
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "C",
+    "verdict": "Main tank on Magmadar and Garr, 17 Lava Bomb hits",
+    "summary": "Top tank on Magmadar and Garr (parse 75), second on most others, with 31 Elemental Fires on Ragnaros. Average 54 against your usual 72. Took 17 Lava Bomb fire hits on the Magmadar wipe and 9 Infernos on Geddon (parse 22). No deaths.",
+    "good": [
+     {
+      "title": "Ragnaros",
+      "text": "Off-tank, 31 Elemental Fires.",
+      "boss": 50672
+     },
+     {
+      "title": "Garr",
+      "text": "Main tank, parse 75.",
+      "boss": 50666
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "medium",
+      "boss": 50664,
+      "text": "17 Lava Bomb fire hits on the wipe."
+     },
+     {
+      "title": "Geddon",
+      "impact": "medium",
+      "boss": 50668,
+      "text": "Nine Inferno hits, parse 22."
+     }
+    ],
+    "bosses": {
+     "50668": {
+      "tone": "bad",
+      "text": "Nine Infernos."
+     }
+    }
+   }
+  },
+  "Eïnherjar": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 67,
+    "ownAvgParseBefore": 61,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 83,
+      "own": 70,
+      "best": 90,
+      "perSec": 1077,
+      "rank": "4/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 20,
+      "own": 82,
+      "best": 96,
+      "perSec": 388,
+      "rank": "20/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 88,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 82,
+      "own": 82,
+      "best": 95,
+      "perSec": 1030,
+      "rank": "5/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 70,
+      "own": 85,
+      "best": 95,
+      "perSec": 752,
+      "rank": "5/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 49,
+      "own": 75,
+      "best": 96,
+      "perSec": 413,
+      "rank": "14/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 63,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 76,
+      "own": 64,
+      "best": 96,
+      "perSec": 1004,
+      "rank": "4/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 61,
+      "own": 71,
+      "best": 92,
+      "perSec": 651,
+      "rank": "4/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 75,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 66,
+      "own": 78,
+      "best": 99,
+      "perSec": 829,
+      "rank": "5/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 77,
+      "own": 80,
+      "best": 92,
+      "perSec": 826,
+      "rank": "3/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 84,
+      "own": 81,
+      "best": 96,
+      "perSec": 939,
+      "rank": "2/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:03",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 1.1,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 2/11"
+      ],
+      "food": [
+       "Well Fed 2/11"
+      ],
+      "juju": [
+       "Juju Power 2/11"
+      ],
+      "drink": [
+       "Winterfall Firewater 2/11",
+       "Gordok Green Grog 2/11"
+      ],
+      "zanza": [
+       "Spirit of Zanza 2/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mighty Rage Potion": 1,
+     "explosive: Goblin Sapper Charge": 2,
+     "potion: Limited Invulnerability Potion": 1,
+     "potion: Free Action Potion": 1,
+     "potion: Great Rage Potion": 1,
+     "raid debuff: Sunder Armor": 35
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B-",
+    "verdict": "Second on Ragnaros, third on Majordomo, 26 Lava Bomb hits",
+    "summary": "Second on Ragnaros, third on Majordomo, fourth on Lucifron, Shazzrah and Sulfuron. Average 67. On Magmadar: 18 Lava Bomb fire hits on the wipe, killed by a Core Hound at 1:03, 8 more fire hits on the kill. Died to a Firesworn on trash.",
+    "good": [
+     {
+      "title": "Ragnaros",
+      "text": "Second, parse 84.",
+      "boss": 50672
+     },
+     {
+      "title": "Majordomo",
+      "text": "Third, parse 77.",
+      "boss": 50671
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "high",
+      "boss": 50664,
+      "text": "26 Lava Bomb fire hits over two pulls, died on the wipe."
+     },
+     {
+      "title": "Gehennas",
+      "impact": "low",
+      "boss": 50665,
+      "text": "Six Rain of Fire hits."
+     }
+    ],
+    "bosses": {
+     "50664": {
+      "tone": "bad",
+      "text": "26 fire hits."
+     }
+    }
+   }
+  },
+  "Feitameita": {
+   "stats": {
+    "class": "Mage",
+    "role": "dps",
+    "avgParse": 27,
+    "ownAvgParseBefore": 49,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 8,
+      "own": null,
+      "best": null,
+      "perSec": 54,
+      "rank": "22/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 67,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 41,
+      "own": null,
+      "best": null,
+      "perSec": 330,
+      "rank": "22/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 78,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 7,
+      "own": null,
+      "best": null,
+      "perSec": 62,
+      "rank": "22/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 72,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 35,
+      "own": null,
+      "best": null,
+      "perSec": 347,
+      "rank": "21/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 86,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 61,
+      "own": null,
+      "best": null,
+      "perSec": 422,
+      "rank": "13/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 83,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 6,
+      "own": null,
+      "best": null,
+      "perSec": 22,
+      "rank": "24/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 73,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 28,
+      "own": null,
+      "best": null,
+      "perSec": 317,
+      "rank": "18/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 71,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 7,
+      "own": null,
+      "best": null,
+      "perSec": 178,
+      "rank": "22/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 35,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 5,
+      "own": null,
+      "best": null,
+      "perSec": 60,
+      "rank": "22/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 49,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 70,
+      "own": null,
+      "best": null,
+      "perSec": 474,
+      "rank": "18/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 87,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:06",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {}
+    },
+    "used": {},
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "D",
+    "verdict": "37 dispels, parse 27",
+    "summary": "37 dispels, 26 of them boss curses (Gehennas' 10, Lucifron's 9, Shazzrah's 7). Damage was very low: average 27, 22nd on Lucifron and Gehennas, last on Golemagg and Majordomo. Died on the Magmadar wipe and to a Lava Surger on trash.",
+    "good": [
+     {
+      "title": "Decurses",
+      "text": "10 Gehennas' Curses, the second most.",
+      "boss": 50665
+     }
+    ],
+    "fix": [
+     {
+      "title": "Damage",
+      "impact": "high",
+      "text": "Last on Golemagg and Majordomo, parse under 10 on five bosses."
+     }
+    ],
+    "bosses": {
+     "50665": {
+      "tone": "good",
+      "text": "10 curses removed."
+     }
+    }
+   }
+  },
+  "Fenhira": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 44,
+    "ownAvgParseBefore": 52,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 38,
+      "own": 40,
+      "best": 69,
+      "perSec": 522,
+      "rank": "11/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 91,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 4,
+      "own": 51,
+      "best": 61,
+      "perSec": 106,
+      "rank": "25/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 31,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 61,
+      "own": 66,
+      "best": 80,
+      "perSec": 682,
+      "rank": "10/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 90,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 42,
+      "own": 47,
+      "best": 53,
+      "perSec": 552,
+      "rank": "12/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 48,
+      "own": 45,
+      "best": 67,
+      "perSec": 403,
+      "rank": "15/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 69,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 75,
+      "own": 52,
+      "best": 71,
+      "perSec": 990,
+      "rank": "5/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 84,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 15,
+      "own": 35,
+      "best": 54,
+      "perSec": 302,
+      "rank": "19/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 72,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 54,
+      "own": 38,
+      "best": 73,
+      "perSec": 715,
+      "rank": "9/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 42,
+      "own": 63,
+      "best": 78,
+      "perSec": 512,
+      "rank": "10/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 60,
+      "own": 81,
+      "best": 87,
+      "perSec": 558,
+      "rank": "14/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:05",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 2.1,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 10/11",
+       "Elixir of the Giants 10/11"
+      ],
+      "food": [
+       "Well Fed 3/11"
+      ]
+     }
+    },
+    "used": {
+     "explosive: Goblin Sapper Charge": 1,
+     "utility: Challenging Shout": 1,
+     "potion: Limited Invulnerability Potion": 1,
+     "potion: Free Action Potion": 1,
+     "potion: Fire Protection Potion": 1,
+     "raid debuff: Sunder Armor": 55,
+     "raid debuff: Demoralizing Shout": 3
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "D+",
+    "verdict": "Fifth on Shazzrah, parse 44",
+    "summary": "Fifth on Shazzrah (990/s). Average 44 against your usual 52. Sulfuron (19th, parse 15) and Lucifron (38) were weak. Died on the Magmadar wipe. Six Rain of Fire hits on Gehennas.",
+    "good": [
+     {
+      "title": "Shazzrah",
+      "text": "Fifth, parse 75.",
+      "boss": 50667
+     }
+    ],
+    "fix": [
+     {
+      "title": "Sulfuron",
+      "impact": "medium",
+      "boss": 50669,
+      "text": "19th, parse 15."
+     },
+     {
+      "title": "Gehennas",
+      "impact": "low",
+      "boss": 50665,
+      "text": "Six Rain of Fire hits."
+     }
+    ],
+    "bosses": {
+     "50669": {
+      "tone": "bad",
+      "text": "Parse 15."
+     }
+    }
+   }
+  },
+  "Foggiie": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 69,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 278,
+      "rank": "7/10 healers",
+      "healShare": 9,
+      "overheal": null,
+      "active": 54,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 288,
+      "rank": "2/11 healers",
+      "healShare": 13,
+      "overheal": 40,
+      "active": 71,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 364,
+      "rank": "4/11 healers",
+      "healShare": 11,
+      "overheal": 61,
+      "active": 45,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 114,
+      "rank": "7/11 healers",
+      "healShare": 8,
+      "overheal": 77,
+      "active": 89,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 204,
+      "rank": "6/11 healers",
+      "healShare": 8,
+      "overheal": 56,
+      "active": 62,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 581,
+      "rank": "4/11 healers",
+      "healShare": 12,
+      "overheal": 48,
+      "active": 51,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 60,
+      "best": 60,
+      "perSec": 67,
+      "rank": "8/11 healers",
+      "healShare": 6,
+      "overheal": 80,
+      "active": 55,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 181,
+      "rank": "11/11 healers",
+      "healShare": 6,
+      "overheal": 65,
+      "active": 85,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 476,
+      "rank": "3/11 healers",
+      "healShare": 12,
+      "overheal": 52,
+      "active": 72,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 361,
+      "rank": "3/11 healers",
+      "healShare": 13,
+      "overheal": 55,
+      "active": 62,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 1.6,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {
+      "drink": [
+       "Gordok Green Grog 9/11",
+       "Kreeg's Stout Beatdown 9/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mana Potion": 2,
+     "utility: Power Infusion": 4
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Sayge's Dark Fortune of Versatility"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Sayge's Dark Fortune of Versatility"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B",
+    "verdict": "43 dispels, second healer on the Magmadar wipe",
+    "summary": "Second of the healers on the Magmadar wipe, third on Majordomo and Ragnaros. 43 dispels, 18 Incite Flames and 7 Ignite Manas. Last on Golemagg. No deaths.",
+    "good": [
+     {
+      "title": "Magmadar",
+      "text": "Second of the healers on the wipe, alive at the end.",
+      "boss": 50664
+     },
+     {
+      "title": "Dispels",
+      "text": "43."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Golemagg",
+      "impact": "low",
+      "boss": 50670,
+      "text": "Last of the healers."
+     }
+    ],
+    "bosses": {
+     "50671": {
+      "tone": "good",
+      "text": "Third of the healers."
+     }
+    }
+   }
+  },
+  "Gertggs": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 82,
+    "ownAvgParseBefore": 75,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 87,
+      "own": 95,
+      "best": 97,
+      "perSec": 1166,
+      "rank": "3/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 76,
+      "own": 93,
+      "best": 98,
+      "perSec": 904,
+      "rank": "2/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 91,
+      "own": 96,
+      "best": 99,
+      "perSec": 1353,
+      "rank": "1/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 80,
+      "own": 95,
+      "best": 99,
+      "perSec": 870,
+      "rank": "1/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 93,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 80,
+      "own": 94,
+      "best": 97,
+      "perSec": 634,
+      "rank": "3/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 81,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 74,
+      "own": 82,
+      "best": 95,
+      "perSec": 963,
+      "rank": "7/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 78,
+      "own": 95,
+      "best": 98,
+      "perSec": 819,
+      "rank": "1/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 90,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 84,
+      "own": 93,
+      "best": 97,
+      "perSec": 1154,
+      "rank": "1/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 80,
+      "own": 91,
+      "best": 95,
+      "perSec": 891,
+      "rank": "2/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 87,
+      "own": 93,
+      "best": 96,
+      "perSec": 1018,
+      "rank": "1/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:15",
+      "by": "Conflagration",
+      "killer": "Conflict Assessor"
+     }
+    ],
+    "consumes": {
+     "perPull": 4.3,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 11/11"
+      ],
+      "food": [
+       "Well Fed 10/11"
+      ],
+      "juju": [
+       "Juju Power 11/11"
+      ],
+      "drink": [
+       "Winterfall Firewater 11/11",
+       "Gordok Green Grog 2/11"
+      ],
+      "zanza": [
+       "Strike of the Scorpok 2/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mighty Rage Potion": 7,
+     "explosive: Dense Dynamite": 1,
+     "raid debuff: Sunder Armor": 48
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "A",
+    "verdict": "First on five bosses, second on two",
+    "summary": "First on Gehennas (1353/s), Garr, Sulfuron, Golemagg and Ragnaros, second on Magmadar and Majordomo, third on Lucifron and Geddon. Average 82 against your usual 75. Kicked a Dark Mending. Died on the Magmadar wipe at 1:15. Seven Rain of Fire hits.",
+    "good": [
+     {
+      "title": "Five firsts",
+      "text": "Gehennas, Garr, Sulfuron, Golemagg, Ragnaros."
+     },
+     {
+      "title": "Sulfuron",
+      "text": "First, and a Dark Mending kicked.",
+      "boss": 50669
+     }
+    ],
+    "fix": [
+     {
+      "title": "Gehennas",
+      "impact": "low",
+      "boss": 50665,
+      "text": "Seven Rain of Fire hits."
+     }
+    ],
+    "bosses": {
+     "50665": {
+      "tone": "good",
+      "text": "First."
+     },
+     "50672": {
+      "tone": "good",
+      "text": "First."
+     }
+    }
+   }
+  },
+  "Giggles": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 78,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": 80,
+      "best": 91,
+      "perSec": 125,
+      "rank": "10/10 healers",
+      "healShare": 4,
+      "overheal": null,
+      "active": 65,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": 75,
+      "best": 91,
+      "perSec": 169,
+      "rank": "6/11 healers",
+      "healShare": 8,
+      "overheal": null,
+      "active": 53,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 266,
+      "rank": "8/11 healers",
+      "healShare": 8,
+      "overheal": null,
+      "active": 56,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 62,
+      "rank": "9/11 healers",
+      "healShare": 4,
+      "overheal": null,
+      "active": 61,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 87,
+      "rank": "9/11 healers",
+      "healShare": 4,
+      "overheal": null,
+      "active": 76,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 80,
+      "best": 96,
+      "perSec": 395,
+      "rank": "7/11 healers",
+      "healShare": 8,
+      "overheal": null,
+      "active": 83,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 75,
+      "best": 95,
+      "perSec": 30,
+      "rank": "9/11 healers",
+      "healShare": 3,
+      "overheal": null,
+      "active": 59,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 201,
+      "rank": "10/11 healers",
+      "healShare": 6,
+      "overheal": 59,
+      "active": 79,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 173,
+      "rank": "9/11 healers",
+      "healShare": 4,
+      "overheal": 51,
+      "active": 69,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": 75,
+      "best": 93,
+      "perSec": 202,
+      "rank": "8/11 healers",
+      "healShare": 7,
+      "overheal": 56,
+      "active": 70,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {}
+    },
+    "used": {
+     "utility: Fear Ward": 4,
+     "utility: Power Infusion": 7
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "C+",
+    "verdict": "70 dispels, 11 Ignite Manas, low healing",
+    "summary": "70 dispels, 11 Ignite Manas on Geddon, the most there. Healing was low: last on Lucifron, ninth or tenth on five more bosses. No deaths.",
+    "good": [
+     {
+      "title": "Geddon",
+      "text": "11 Ignite Manas dispelled, the most.",
+      "boss": 50668
+     },
+     {
+      "title": "Dispels",
+      "text": "70."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Healing share",
+      "impact": "high",
+      "text": "Ninth or lower on six of ten bosses."
+     }
+    ],
+    "bosses": {
+     "50668": {
+      "tone": "good",
+      "text": "11 Ignite Manas."
+     }
+    }
+   }
+  },
+  "Künigünde": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 70,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 465,
+      "rank": "1/10 healers",
+      "healShare": 15,
+      "overheal": 32,
+      "active": 71,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": 75,
+      "best": 80,
+      "perSec": 165,
+      "rank": "7/11 healers",
+      "healShare": 7,
+      "overheal": null,
+      "active": 52,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 373,
+      "rank": "3/11 healers",
+      "healShare": 11,
+      "overheal": null,
+      "active": 87,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 38,
+      "rank": "10/11 healers",
+      "healShare": 2,
+      "overheal": 92,
+      "active": 82,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 407,
+      "rank": "2/11 healers",
+      "healShare": 17,
+      "overheal": 53,
+      "active": 82,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 758,
+      "rank": "3/11 healers",
+      "healShare": 15,
+      "overheal": 30,
+      "active": 54,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 60,
+      "best": 82,
+      "perSec": 85,
+      "rank": "7/11 healers",
+      "healShare": 7,
+      "overheal": null,
+      "active": 35,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 80,
+      "best": 86,
+      "perSec": 282,
+      "rank": "7/11 healers",
+      "healShare": 9,
+      "overheal": 48,
+      "active": 94,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 406,
+      "rank": "5/11 healers",
+      "healShare": 10,
+      "overheal": 51,
+      "active": 91,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 294,
+      "rank": "4/11 healers",
+      "healShare": 11,
+      "overheal": 60,
+      "active": 67,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 2.9,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 11/11",
+       "Elixir of Fortitude 2/11"
+      ],
+      "food": [
+       "Well Fed 7/11"
+      ],
+      "drink": [
+       "Gordok Green Grog 6/11",
+       "Kreeg's Stout Beatdown 6/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Fear Ward": 14,
+     "utility: Power Infusion": 11,
+     "potion: Fire Protection Potion": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B",
+    "verdict": "Top healer on Lucifron, second on Geddon",
+    "summary": "First of the healers on Lucifron (15%), second on Geddon (17%), third on Gehennas and Shazzrah (758/s). Tenth on Garr. No deaths.",
+    "good": [
+     {
+      "title": "Lucifron",
+      "text": "First of the healers.",
+      "boss": 50663
+     },
+     {
+      "title": "Geddon",
+      "text": "Second of the healers, 17%.",
+      "boss": 50668
+     }
+    ],
+    "fix": [
+     {
+      "title": "Garr",
+      "impact": "low",
+      "boss": 50666,
+      "text": "Tenth of the healers, 92% overheal."
+     }
+    ],
+    "bosses": {
+     "50663": {
+      "tone": "good",
+      "text": "First of the healers."
+     }
+    }
+   }
+  },
+  "Labwar": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 48,
+    "ownAvgParseBefore": 60,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 46,
+      "own": 78,
+      "best": 78,
+      "perSec": 577,
+      "rank": "8/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 89,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 49,
+      "own": 80,
+      "best": 80,
+      "perSec": 622,
+      "rank": "10/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 34,
+      "own": 91,
+      "best": 91,
+      "perSec": 464,
+      "rank": "13/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 55,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 55,
+      "own": 88,
+      "best": 88,
+      "perSec": 637,
+      "rank": "7/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 40,
+      "own": 77,
+      "best": 77,
+      "perSec": 365,
+      "rank": "17/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 76,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 58,
+      "own": 87,
+      "best": 87,
+      "perSec": 707,
+      "rank": "8/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 31,
+      "own": 80,
+      "best": 80,
+      "perSec": 437,
+      "rank": "12/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 82,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 48,
+      "own": 87,
+      "best": 87,
+      "perSec": 668,
+      "rank": "11/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 42,
+      "own": 92,
+      "best": 92,
+      "perSec": 507,
+      "rank": "11/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 77,
+      "own": 87,
+      "best": 87,
+      "perSec": 778,
+      "rank": "5/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:21",
+      "by": "Melee",
+      "killer": "Magmadar"
+     }
+    ],
+    "consumes": {
+     "perPull": 1.6,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 9/11",
+       "Elixir of the Giants 9/11"
+      ]
+     }
+    },
+    "used": {
+     "explosive: Dense Dynamite": 2,
+     "raid debuff: Sunder Armor": 66
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "D+",
+    "verdict": "33 Lava Bomb hits on the Magmadar wipe",
+    "summary": "Fifth on Ragnaros (parse 77). Average 48 against your usual 60. On the Magmadar wipe you took 33 Lava Bomb fire hits, the most of anyone, and Magmadar killed you at 1:21. Seven Infernos on Geddon, six Rain of Fire hits on Gehennas, five Lava Bursts.",
+    "good": [
+     {
+      "title": "Ragnaros",
+      "text": "Fifth, parse 77.",
+      "boss": 50672
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "high",
+      "boss": 50664,
+      "text": "33 Lava Bomb fire hits on the wipe, then killed by Magmadar."
+     },
+     {
+      "title": "Geddon",
+      "impact": "medium",
+      "boss": 50668,
+      "text": "Seven Inferno hits, 17th."
+     }
+    ],
+    "bosses": {
+     "50664": {
+      "tone": "bad",
+      "text": "33 fire hits."
+     }
+    }
+   }
+  },
+  "Macharius": {
+   "stats": {
+    "class": "Warrior",
+    "role": "tank",
+    "avgParse": 77,
+    "ownAvgParseBefore": 67,
+    "raidMedianParse": 59,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 60,
+      "own": 73,
+      "best": 95,
+      "perSec": 441,
+      "rank": "3/4 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 67,
+      "own": 42,
+      "best": 88,
+      "perSec": 780,
+      "rank": "6/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 90,
+      "own": 80,
+      "best": 97,
+      "perSec": 867,
+      "rank": "1/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 75,
+      "own": 82,
+      "best": 96,
+      "perSec": 424,
+      "rank": "2/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 65,
+      "own": 44,
+      "best": 93,
+      "perSec": 503,
+      "rank": "7/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 80,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 82,
+      "own": 76,
+      "best": 82,
+      "perSec": 838,
+      "rank": "1/1 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 82,
+      "own": 79,
+      "best": 96,
+      "perSec": 534,
+      "rank": "1/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 84,
+      "activeMedian": 84,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 88,
+      "own": 76,
+      "best": 98,
+      "perSec": 749,
+      "rank": "1/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 77,
+      "own": 74,
+      "best": 96,
+      "perSec": 441,
+      "rank": "1/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 91,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 83,
+      "own": 86,
+      "best": 97,
+      "perSec": 608,
+      "rank": "1/2 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:14",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 5.5,
+     "roleMedian": 2.2,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 11/11",
+       "Elixir of Fortitude 11/11",
+       "Elixir of the Giants 11/11",
+       "Greater Armor 11/11"
+      ],
+      "food": [
+       "Well Fed 9/11"
+      ],
+      "drink": [
+       "Gordok Green Grog 7/11"
+      ]
+     }
+    },
+    "used": {
+     "explosive: Goblin Sapper Charge": 1,
+     "utility: Challenging Shout": 1,
+     "potion: Major Healthstone": 1,
+     "raid debuff: Sunder Armor": 87,
+     "raid debuff: Demoralizing Shout": 2
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "A-",
+    "verdict": "Main tank on six bosses, 59 Elemental Fires on Ragnaros",
+    "summary": "Top tank on Gehennas (parse 90), Shazzrah, Sulfuron, Golemagg (88), Majordomo and Ragnaros, where you took 59 Elemental Fires. Average 77 against your usual 67. Killed by a Core Hound at 1:14 of the Magmadar wipe.",
+    "good": [
+     {
+      "title": "Ragnaros",
+      "text": "Main tank, 59 Elemental Fires.",
+      "boss": 50672
+     },
+     {
+      "title": "Golemagg",
+      "text": "Main tank, parse 88.",
+      "boss": 50670
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "medium",
+      "boss": 50664,
+      "text": "Killed by a Core Hound on the wipe, the fourth tank down."
+     }
+    ],
+    "bosses": {
+     "50672": {
+      "tone": "good",
+      "text": "59 Elemental Fires."
+     }
+    }
+   }
+  },
+  "Marulock": {
+   "stats": {
+    "class": "Warlock",
+    "role": "dps",
+    "avgParse": 31,
+    "ownAvgParseBefore": 50,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 17,
+      "own": 35,
+      "best": 81,
+      "perSec": 124,
+      "rank": "19/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 88,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 44,
+      "own": 36,
+      "best": 76,
+      "perSec": 331,
+      "rank": "21/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 1
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:16",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 0.2,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 2/11"
+      ]
+     }
+    },
+    "used": {
+     "raid debuff: Curse of Recklessness": 23
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "F",
+    "verdict": "Two bosses, parse 31, died on the wipe",
+    "summary": "Only in the log for Lucifron (19th, parse 17) and Magmadar, where a Core Hound killed you on the wipe.",
+    "good": [
+     {
+      "title": "Magmadar",
+      "text": "Parse 44 on the kill attempt.",
+      "boss": 50664
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lucifron",
+      "impact": "medium",
+      "boss": 50663,
+      "text": "19th, parse 17."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Mercîless": {
+   "stats": {
+    "class": "Warrior",
+    "role": "tank",
+    "avgParse": 59,
+    "ownAvgParseBefore": 67,
+    "raidMedianParse": 59,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 75,
+      "own": 73,
+      "best": 91,
+      "perSec": 583,
+      "rank": "1/4 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 62,
+      "own": 83,
+      "best": 96,
+      "perSec": 735,
+      "rank": "7/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 90,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 66,
+      "own": 76,
+      "best": 95,
+      "perSec": 750,
+      "rank": "9/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 52,
+      "own": 80,
+      "best": 95,
+      "perSec": 615,
+      "rank": "9/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 55,
+      "own": 72,
+      "best": 95,
+      "perSec": 443,
+      "rank": "11/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 72,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 47,
+      "own": 67,
+      "best": 91,
+      "perSec": 591,
+      "rank": "12/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 56,
+      "own": 67,
+      "best": 83,
+      "perSec": 613,
+      "rank": "5/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 70,
+      "own": 73,
+      "best": 92,
+      "perSec": 876,
+      "rank": "4/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 38,
+      "own": 76,
+      "best": 90,
+      "perSec": 484,
+      "rank": "12/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 82,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 68,
+      "own": 78,
+      "best": 92,
+      "perSec": 655,
+      "rank": "9/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "0:47",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 2,
+     "roleMedian": 2.2,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 2/11"
+      ],
+      "food": [
+       "Well Fed 3/11",
+       "Blessed Sunfruit 2/11"
+      ],
+      "juju": [
+       "Juju Power 11/11"
+      ],
+      "drink": [
+       "Gordok Green Grog 2/11"
+      ],
+      "zanza": [
+       "Rage of Ages 2/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mighty Rage Potion": 4,
+     "utility: Challenging Shout": 1,
+     "potion: Limited Invulnerability Potion": 1,
+     "raid debuff: Sunder Armor": 113,
+     "raid debuff: Demoralizing Shout": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "C",
+    "verdict": "Tanked Lucifron, first tank to die on Magmadar",
+    "summary": "Top tank on Lucifron (parse 75), fourth on Golemagg damage. Average 59 against your usual 67. A Core Hound killed you at 0:47 of the Magmadar wipe, the first tank down. Seven Infernos on Geddon, seven Rain of Fire hits, five Lava Bursts.",
+    "good": [
+     {
+      "title": "Lucifron",
+      "text": "Main tank, parse 75.",
+      "boss": 50663
+     },
+     {
+      "title": "Golemagg",
+      "text": "Fourth.",
+      "boss": 50670
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "high",
+      "boss": 50664,
+      "text": "Killed by a Core Hound at 0:47, the first tank down."
+     },
+     {
+      "title": "Geddon",
+      "impact": "low",
+      "boss": 50668,
+      "text": "Seven Inferno hits."
+     }
+    ],
+    "bosses": {
+     "50664": {
+      "tone": "bad",
+      "text": "First tank down."
+     }
+    }
+   }
+  },
+  "Nessla": {
+   "stats": {
+    "class": "Rogue",
+    "role": "dps",
+    "avgParse": 40,
+    "ownAvgParseBefore": 72,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 38,
+      "own": 66,
+      "best": 87,
+      "perSec": 442,
+      "rank": "14/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 88,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 37,
+      "own": 87,
+      "best": 88,
+      "perSec": 477,
+      "rank": "17/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 94,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 13,
+      "own": 69,
+      "best": 76,
+      "perSec": 298,
+      "rank": "17/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 49,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 42,
+      "own": 80,
+      "best": 96,
+      "perSec": 498,
+      "rank": "16/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 13,
+      "own": 88,
+      "best": 88,
+      "perSec": 230,
+      "rank": "23/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 53,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 61,
+      "own": 89,
+      "best": 89,
+      "perSec": 607,
+      "rank": "11/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 41,
+      "own": 71,
+      "best": 80,
+      "perSec": 461,
+      "rank": "11/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 81,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 42,
+      "own": 92,
+      "best": 92,
+      "perSec": 537,
+      "rank": "15/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 62,
+      "own": 73,
+      "best": 82,
+      "perSec": 520,
+      "rank": "9/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 47,
+      "own": 81,
+      "best": 86,
+      "perSec": 449,
+      "rank": "19/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0.6,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 7/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Thistle Tea": 1,
+     "potion: Healing Potion": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Songflower Serenade",
+       "Sayge's Dark Fortune of Damage"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Songflower Serenade",
+       "Sayge's Dark Fortune of Damage"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "D+",
+    "verdict": "Parse 40 against your usual 72",
+    "summary": "Ninth on Majordomo (parse 62). Average 40 against your usual 72. 23rd on Geddon (13) and 17th on Gehennas (13). One of Geddon's Living Bombs. No deaths.",
+    "good": [
+     {
+      "title": "Majordomo",
+      "text": "Ninth, parse 62.",
+      "boss": 50671
+     }
+    ],
+    "fix": [
+     {
+      "title": "Average parse",
+      "impact": "high",
+      "text": "40 against your usual 72."
+     },
+     {
+      "title": "Geddon",
+      "impact": "medium",
+      "boss": 50668,
+      "text": "23rd of 24."
+     }
+    ],
+    "bosses": {
+     "50668": {
+      "tone": "bad",
+      "text": "23rd."
+     }
+    }
+   }
+  },
+  "Orbywan": {
+   "stats": {
+    "class": "Mage",
+    "role": "dps",
+    "avgParse": 59,
+    "ownAvgParseBefore": 62,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 26,
+      "own": 54,
+      "best": 84,
+      "perSec": 121,
+      "rank": "20/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 89,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 40,
+      "own": 19,
+      "best": 93,
+      "perSec": 323,
+      "rank": "23/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 44,
+      "own": 73,
+      "best": 86,
+      "perSec": 200,
+      "rank": "20/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 61,
+      "own": 69,
+      "best": 86,
+      "perSec": 454,
+      "rank": "17/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 93,
+      "own": 37,
+      "best": 54,
+      "perSec": 672,
+      "rank": "1/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 50,
+      "own": 56,
+      "best": 82,
+      "perSec": 131,
+      "rank": "22/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 68,
+      "own": 78,
+      "best": 88,
+      "perSec": 483,
+      "rank": "10/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 84,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 87,
+      "own": 60,
+      "best": 72,
+      "perSec": 609,
+      "rank": "13/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 40,
+      "own": 94,
+      "best": 95,
+      "perSec": 208,
+      "rank": "19/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 79,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 83,
+      "own": 83,
+      "best": 85,
+      "perSec": 557,
+      "rank": "15/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:08",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 3.6,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "zanza": [
+       "Swiftness of Zanza 2/11"
+      ],
+      "elixir": [
+       "Frost Power 9/11",
+       "Mageblood Elixir 2/11",
+       "Greater Arcane Elixir 11/11"
+      ],
+      "food": [
+       "Well Fed 8/11"
+      ],
+      "drink": [
+       "Kreeg's Stout Beatdown 8/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mana Potion": 2
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B",
+    "verdict": "70 decurses, first on Geddon",
+    "summary": "70 curses removed: 43 Ancient Hysterias, 13 Gehennas', 8 Lucifron's, 5 Shazzrah's. First on Geddon (672/s, parse 93), 87 on Golemagg. Kicked a Dark Mending. Low on the curse bosses while decursing (20th on Lucifron and Gehennas, 22nd on Shazzrah). Died on the Magmadar wipe.",
+    "good": [
+     {
+      "title": "Decurses",
+      "text": "70, the most in the raid."
+     },
+     {
+      "title": "Geddon",
+      "text": "First, parse 93.",
+      "boss": 50668
+     }
+    ],
+    "fix": [
+     {
+      "title": "Majordomo",
+      "impact": "low",
+      "boss": 50671,
+      "text": "19th, parse 40."
+     }
+    ],
+    "bosses": {
+     "50665": {
+      "tone": "good",
+      "text": "13 curses removed."
+     },
+     "50668": {
+      "tone": "good",
+      "text": "First."
+     }
+    }
+   }
+  },
+  "Paiyro": {
+   "stats": {
+    "class": "Mage",
+    "role": "dps",
+    "avgParse": 65,
+    "ownAvgParseBefore": 49,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 12,
+      "own": 56,
+      "best": 56,
+      "perSec": 73,
+      "rank": "21/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 55,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 84,
+      "own": 34,
+      "best": 34,
+      "perSec": 530,
+      "rank": "14/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 93,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 63,
+      "own": 8,
+      "best": 8,
+      "perSec": 273,
+      "rank": "18/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 76,
+      "own": 47,
+      "best": 47,
+      "perSec": 531,
+      "rank": "14/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 80,
+      "own": 53,
+      "best": 53,
+      "perSec": 526,
+      "rank": "5/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 83,
+      "own": 52,
+      "best": 52,
+      "perSec": 270,
+      "rank": "21/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 53,
+      "own": 10,
+      "best": 10,
+      "perSec": 416,
+      "rank": "13/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 86,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 81,
+      "own": 42,
+      "best": 42,
+      "perSec": 564,
+      "rank": "14/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 37,
+      "own": 53,
+      "best": 53,
+      "perSec": 199,
+      "rank": "20/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 75,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 83,
+      "own": 59,
+      "best": 59,
+      "perSec": 562,
+      "rank": "13/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 96,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:17",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 1.8,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 10/11",
+       "Greater Arcane Elixir 10/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Demonic Rune": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "C+",
+    "verdict": "Fifth on Geddon, 12 on Lucifron",
+    "summary": "Fifth on Geddon, 84 on the Magmadar wipe, 83 on Shazzrah and Ragnaros. Average 65 against your usual 49. Lucifron (21st, parse 12) and Majordomo (20th) were weak. 11 curses removed. Died on the Magmadar wipe.",
+    "good": [
+     {
+      "title": "Geddon",
+      "text": "Fifth, parse 80.",
+      "boss": 50668
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lucifron",
+      "impact": "medium",
+      "boss": 50663,
+      "text": "21st, parse 12."
+     },
+     {
+      "title": "Majordomo",
+      "impact": "low",
+      "boss": 50671,
+      "text": "20th of 22."
+     }
+    ],
+    "bosses": {
+     "50663": {
+      "tone": "bad",
+      "text": "Parse 12."
+     }
+    }
+   }
+  },
+  "Phemme": {
+   "stats": {
+    "class": "Druid",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 72,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 404,
+      "rank": "2/10 healers",
+      "healShare": 13,
+      "overheal": 44,
+      "active": 73,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 273,
+      "rank": "3/11 healers",
+      "healShare": 12,
+      "overheal": 59,
+      "active": 93,
+      "activeMedian": 72,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 328,
+      "rank": "5/11 healers",
+      "healShare": 10,
+      "overheal": 52,
+      "active": 52,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 222,
+      "rank": "3/11 healers",
+      "healShare": 15,
+      "overheal": 64,
+      "active": 89,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 280,
+      "rank": "4/11 healers",
+      "healShare": 11,
+      "overheal": 58,
+      "active": 59,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 854,
+      "rank": "2/11 healers",
+      "healShare": 17,
+      "overheal": 42,
+      "active": 100,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 218,
+      "rank": "2/11 healers",
+      "healShare": 19,
+      "overheal": 73,
+      "active": 82,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 329,
+      "rank": "2/11 healers",
+      "healShare": 11,
+      "overheal": 57,
+      "active": 90,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 566,
+      "rank": "2/11 healers",
+      "healShare": 14,
+      "overheal": 49,
+      "active": 94,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 387,
+      "rank": "2/11 healers",
+      "healShare": 14,
+      "overheal": 52,
+      "active": 94,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:24",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 1,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 11/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Innervate": 8,
+     "potion: Mana Potion": 6,
+     "raid debuff: Faerie Fire": 48
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "A-",
+    "verdict": "Second healer on six bosses",
+    "summary": "Second of the healers on Lucifron, Shazzrah (854/s), Sulfuron (19%), Golemagg, Majordomo and Ragnaros, third on Magmadar and Garr. 14 Ancient Hysterias removed. Died last on the Magmadar wipe, at 1:24.",
+    "good": [
+     {
+      "title": "Second place",
+      "text": "Second of the healers on six bosses."
+     },
+     {
+      "title": "Sulfuron",
+      "text": "19% of the healing.",
+      "boss": 50669
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "low",
+      "boss": 50664,
+      "text": "Eight Lava Bomb fire hits on the kill."
+     }
+    ],
+    "bosses": {
+     "50667": {
+      "tone": "good",
+      "text": "Second of the healers."
+     }
+    }
+   }
+  },
+  "Roguina": {
+   "stats": {
+    "class": "Rogue",
+    "role": "dps",
+    "avgParse": 17,
+    "ownAvgParseBefore": 23,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 21,
+      "own": 21,
+      "best": 21,
+      "perSec": 319,
+      "rank": "16/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 84,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 8,
+      "own": 9,
+      "best": 9,
+      "perSec": 281,
+      "rank": "24/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 71,
+      "activeMedian": 94,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 17,
+      "own": 25,
+      "best": 25,
+      "perSec": 323,
+      "rank": "14/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 59,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 16,
+      "own": 26,
+      "best": 26,
+      "perSec": 355,
+      "rank": "20/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 93,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 16,
+      "own": 36,
+      "best": 36,
+      "perSec": 248,
+      "rank": "21/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 50,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 26,
+      "own": 22,
+      "best": 22,
+      "perSec": 377,
+      "rank": "18/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 78,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 8,
+      "own": 23,
+      "best": 23,
+      "perSec": 219,
+      "rank": "22/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 59,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 22,
+      "own": 26,
+      "best": 26,
+      "perSec": 430,
+      "rank": "20/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 10,
+      "own": 8,
+      "best": 8,
+      "perSec": 244,
+      "rank": "17/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 63,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 26,
+      "own": 17,
+      "best": 17,
+      "perSec": 351,
+      "rank": "21/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 87,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0.9,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 4/11",
+       "Elixir of the Giants 4/11"
+      ],
+      "drink": [
+       "Winterfall Firewater 2/11"
+      ]
+     }
+    },
+    "used": {},
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "F",
+    "verdict": "Parse 17, last on Sulfuron",
+    "summary": "Average parse 17. Last on Sulfuron, 24th on Magmadar (parse 8), parse under 27 on every boss. Seven Inferno hits on Geddon. Died to a Firesworn's Eruption on trash.",
+    "good": [
+     {
+      "title": "Ragnaros",
+      "text": "Parse 26.",
+      "boss": 50672
+     }
+    ],
+    "fix": [
+     {
+      "title": "Damage",
+      "impact": "high",
+      "text": "Parse under 27 on all ten bosses."
+     },
+     {
+      "title": "Geddon",
+      "impact": "low",
+      "boss": 50668,
+      "text": "Seven Inferno hits."
+     }
+    ],
+    "bosses": {
+     "50669": {
+      "tone": "bad",
+      "text": "Last."
+     }
+    }
+   }
+  },
+  "Sabrina": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 60,
+    "ownAvgParseBefore": 56,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 81,
+      "own": 71,
+      "best": 85,
+      "perSec": 967,
+      "rank": "5/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 70,
+      "own": 70,
+      "best": 93,
+      "perSec": 814,
+      "rank": "5/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 75,
+      "own": 73,
+      "best": 83,
+      "perSec": 879,
+      "rank": "7/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 53,
+      "own": 70,
+      "best": 90,
+      "perSec": 624,
+      "rank": "8/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 29,
+      "own": 73,
+      "best": 95,
+      "perSec": 305,
+      "rank": "19/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 65,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 84,
+      "own": 57,
+      "best": 90,
+      "perSec": 1210,
+      "rank": "2/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 41,
+      "own": 41,
+      "best": 79,
+      "perSec": 505,
+      "rank": "9/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 66,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 49,
+      "own": 58,
+      "best": 86,
+      "perSec": 675,
+      "rank": "10/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 54,
+      "own": 56,
+      "best": 82,
+      "perSec": 599,
+      "rank": "7/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 61,
+      "own": 72,
+      "best": 88,
+      "perSec": 564,
+      "rank": "12/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:03",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 1.8,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 11/11"
+      ],
+      "juju": [
+       "Juju Power 7/11"
+      ],
+      "zanza": [
+       "Spirit of Zanza 2/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Intimidating Shout": 1,
+     "utility: Challenging Shout": 1,
+     "potion: Limited Invulnerability Potion": 1,
+     "raid debuff: Sunder Armor": 82,
+     "raid debuff: Demoralizing Shout": 3
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Sayge's Dark Fortune of Damage"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Sayge's Dark Fortune of Damage"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B-",
+    "verdict": "Second on Shazzrah, fifth on Lucifron",
+    "summary": "Second on Shazzrah (1210/s), fifth on Lucifron and Magmadar. Average 60 against your usual 56. Geddon was weak (19th, 29). Died on the Magmadar wipe.",
+    "good": [
+     {
+      "title": "Shazzrah",
+      "text": "Second, 1210/s.",
+      "boss": 50667
+     }
+    ],
+    "fix": [
+     {
+      "title": "Geddon",
+      "impact": "medium",
+      "boss": 50668,
+      "text": "19th, parse 29."
+     }
+    ],
+    "bosses": {
+     "50667": {
+      "tone": "good",
+      "text": "Second."
+     }
+    }
+   }
+  },
+  "Salma": {
+   "stats": {
+    "class": "Paladin",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 74,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 355,
+      "rank": "3/10 healers",
+      "healShare": 12,
+      "overheal": null,
+      "active": 91,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 142,
+      "rank": "8/11 healers",
+      "healShare": 6,
+      "overheal": 63,
+      "active": 83,
+      "activeMedian": 72,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": 90,
+      "best": 90,
+      "perSec": 156,
+      "rank": "11/11 healers",
+      "healShare": 5,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 151,
+      "rank": "6/11 healers",
+      "healShare": 10,
+      "overheal": 68,
+      "active": 87,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": 90,
+      "best": 90,
+      "perSec": 161,
+      "rank": "8/11 healers",
+      "healShare": 7,
+      "overheal": null,
+      "active": 55,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 90,
+      "best": 90,
+      "perSec": 311,
+      "rank": "8/11 healers",
+      "healShare": 6,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 60,
+      "best": 60,
+      "perSec": 85,
+      "rank": "6/11 healers",
+      "healShare": 7,
+      "overheal": 74,
+      "active": 56,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 304,
+      "rank": "5/11 healers",
+      "healShare": 10,
+      "overheal": 38,
+      "active": 86,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 150,
+      "rank": "11/11 healers",
+      "healShare": 4,
+      "overheal": 67,
+      "active": 91,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 157,
+      "rank": "10/11 healers",
+      "healShare": 6,
+      "overheal": 68,
+      "active": 93,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:20",
+      "by": "Serrated Bite",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {}
+    },
+    "used": {
+     "potion: Mana Potion": 1,
+     "utility: Blessing of Protection": 1,
+     "utility: Lay on Hands": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "C",
+    "verdict": "Third healer on Lucifron, last on Gehennas and Majordomo",
+    "summary": "Third of the healers on Lucifron, fifth on Golemagg. Last on Gehennas and Majordomo, tenth on Ragnaros. A Core Hound's Serrated Bite killed you on the Magmadar wipe.",
+    "good": [
+     {
+      "title": "Lucifron",
+      "text": "Third of the healers.",
+      "boss": 50663
+     }
+    ],
+    "fix": [
+     {
+      "title": "Healing share",
+      "impact": "medium",
+      "text": "Last on Gehennas and Majordomo."
+     }
+    ],
+    "bosses": {
+     "50671": {
+      "tone": "bad",
+      "text": "Last of the healers."
+     }
+    }
+   }
+  },
+  "Shaaw": {
+   "stats": {
+    "class": "Rogue",
+    "role": "dps",
+    "avgParse": 40,
+    "ownAvgParseBefore": 57,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 52,
+      "own": 68,
+      "best": 79,
+      "perSec": 517,
+      "rank": "12/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 87,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 23,
+      "own": 50,
+      "best": 86,
+      "perSec": 408,
+      "rank": "19/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 86,
+      "activeMedian": 94,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 62,
+      "own": 60,
+      "best": 87,
+      "perSec": 574,
+      "rank": "12/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 90,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 26,
+      "own": 58,
+      "best": 85,
+      "perSec": 418,
+      "rank": "18/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 43,
+      "own": 82,
+      "best": 91,
+      "perSec": 385,
+      "rank": "16/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 72,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 31,
+      "own": 66,
+      "best": 80,
+      "perSec": 415,
+      "rank": "15/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 84,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 17,
+      "own": 57,
+      "best": 79,
+      "perSec": 322,
+      "rank": "16/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 68,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 33,
+      "own": 63,
+      "best": 87,
+      "perSec": 489,
+      "rank": "16/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 55,
+      "own": 71,
+      "best": 88,
+      "perSec": 480,
+      "rank": "13/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 80,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 60,
+      "own": 80,
+      "best": 85,
+      "perSec": 517,
+      "rank": "17/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0.8,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 2/11"
+      ],
+      "juju": [
+       "Juju Power 2/11"
+      ],
+      "drink": [
+       "Gordok Green Grog 1/11"
+      ],
+      "food": [
+       "Increased Agility 4/11"
+      ]
+     }
+    },
+    "used": {},
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "D+",
+    "verdict": "2 Dark Mendings kicked, parse 40",
+    "summary": "Kicked 2 of Sulfuron's Dark Mendings. Average 40 against your usual 57. Sulfuron (16th, 17), Magmadar (23) and Garr (26) were weak. Nine Lava Bomb hits on the wipe, seven Infernos, seven Rain of Fire hits. No deaths.",
+    "good": [
+     {
+      "title": "Sulfuron",
+      "text": "2 Dark Mendings kicked.",
+      "boss": 50669
+     }
+    ],
+    "fix": [
+     {
+      "title": "Average parse",
+      "impact": "medium",
+      "text": "40 against your usual 57."
+     },
+     {
+      "title": "Geddon",
+      "impact": "low",
+      "boss": 50668,
+      "text": "Seven Inferno hits."
+     }
+    ],
+    "bosses": {
+     "50669": {
+      "tone": "good",
+      "text": "2 Dark Mendings kicked."
+     }
+    }
+   }
+  },
+  "Skoomael": {
+   "stats": {
+    "class": "Druid",
+    "role": "dps",
+    "avgParse": 72,
+    "ownAvgParseBefore": 85,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 93,
+      "own": 92,
+      "best": 99,
+      "perSec": 574,
+      "rank": "9/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 81,
+      "own": 88,
+      "best": 99,
+      "perSec": 500,
+      "rank": "16/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 65,
+      "own": 81,
+      "best": 97,
+      "perSec": 310,
+      "rank": "15/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 54,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 87,
+      "own": 90,
+      "best": 99,
+      "perSec": 562,
+      "rank": "11/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 77,
+      "own": 85,
+      "best": 99,
+      "perSec": 350,
+      "rank": "18/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 73,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 49,
+      "own": 83,
+      "best": 97,
+      "perSec": 333,
+      "rank": "19/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 46,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 71,
+      "own": 89,
+      "best": 98,
+      "perSec": 325,
+      "rank": "15/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 74,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 74,
+      "own": 90,
+      "best": 99,
+      "perSec": 462,
+      "rank": "19/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 92,
+      "own": 92,
+      "best": 98,
+      "perSec": 462,
+      "rank": "14/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 77,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 34,
+      "own": 93,
+      "best": 99,
+      "perSec": 236,
+      "rank": "23/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 1
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Ragnaros",
+      "id": 50672,
+      "pull": "1 (kill)",
+      "at": "0:31",
+      "by": "Elemental Fire",
+      "killer": "Ragnaros"
+     }
+    ],
+    "consumes": {
+     "perPull": 0.2,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 2/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Innervate": 6,
+     "raid debuff: Faerie Fire (Feral)": 64
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Fengus' Ferocity",
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "D+",
+    "verdict": "Last on Ragnaros, dead to Elemental Fire at 0:31",
+    "summary": "Average 72 against your usual 85. Last of 23 on Ragnaros at 236/s, after Elemental Fire killed you at 0:31. 26 Lava Bomb fire hits over the two Magmadar pulls. 93 on Lucifron and 92 on Majordomo were the bright spots.",
+    "good": [
+     {
+      "title": "Lucifron",
+      "text": "Ninth, parse 93.",
+      "boss": 50663
+     },
+     {
+      "title": "Majordomo",
+      "text": "Parse 92.",
+      "boss": 50671
+     }
+    ],
+    "fix": [
+     {
+      "title": "Ragnaros",
+      "impact": "high",
+      "boss": 50672,
+      "text": "Killed by Elemental Fire at 0:31, last on damage."
+     },
+     {
+      "title": "Magmadar",
+      "impact": "medium",
+      "boss": 50664,
+      "text": "26 Lava Bomb fire hits over two pulls."
+     }
+    ],
+    "bosses": {
+     "50672": {
+      "tone": "bad",
+      "text": "Died at 0:31, last."
+     }
+    }
+   }
+  },
+  "Sneakycatto": {
+   "stats": {
+    "class": "Rogue",
+    "role": "dps",
+    "avgParse": 61,
+    "ownAvgParseBefore": 81,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 29,
+      "own": 74,
+      "best": 90,
+      "perSec": 401,
+      "rank": "15/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 66,
+      "own": 76,
+      "best": 92,
+      "perSec": 617,
+      "rank": "11/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 93,
+      "activeMedian": 94,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 83,
+      "own": 83,
+      "best": 95,
+      "perSec": 856,
+      "rank": "8/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 55,
+      "own": 93,
+      "best": 98,
+      "perSec": 562,
+      "rank": "10/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 53,
+      "own": 80,
+      "best": 89,
+      "perSec": 424,
+      "rank": "12/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 59,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 72,
+      "own": 91,
+      "best": 91,
+      "perSec": 696,
+      "rank": "9/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 56,
+      "own": 84,
+      "best": 95,
+      "perSec": 543,
+      "rank": "7/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 79,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 56,
+      "own": 87,
+      "best": 94,
+      "perSec": 613,
+      "rank": "12/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 64,
+      "own": 95,
+      "best": 97,
+      "perSec": 532,
+      "rank": "8/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 80,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 72,
+      "own": 90,
+      "best": 95,
+      "perSec": 591,
+      "rank": "11/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 89,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 1,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "drink": [
+       "Winterfall Firewater 1/11"
+      ],
+      "food": [
+       "Blessed Sunfruit 10/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Thistle Tea": 2,
+     "potion: Free Action Potion": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": null
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "C",
+    "verdict": "Parse 61 against your usual 81",
+    "summary": "Seventh on Sulfuron, eighth on Gehennas (parse 83). Average 61 against your usual 81. Lucifron (15th, 29) was the weak one. One of Geddon's Living Bombs. Seven Rain of Fire hits. No deaths.",
+    "good": [
+     {
+      "title": "Gehennas",
+      "text": "Eighth, parse 83.",
+      "boss": 50665
+     }
+    ],
+    "fix": [
+     {
+      "title": "Average parse",
+      "impact": "medium",
+      "text": "61 against your usual 81."
+     },
+     {
+      "title": "Lucifron",
+      "impact": "low",
+      "boss": 50663,
+      "text": "15th, parse 29."
+     }
+    ],
+    "bosses": {
+     "50663": {
+      "tone": "bad",
+      "text": "Parse 29."
+     }
+    }
+   }
+  },
+  "Speldosan": {
+   "stats": {
+    "class": "Hunter",
+    "role": "dps",
+    "avgParse": 75,
+    "ownAvgParseBefore": 76,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 82,
+      "own": 56,
+      "best": 91,
+      "perSec": 573,
+      "rank": "10/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 84,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 78,
+      "own": 68,
+      "best": 89,
+      "perSec": 501,
+      "rank": "15/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 94,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 82,
+      "own": 80,
+      "best": 96,
+      "perSec": 583,
+      "rank": "11/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 91,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 57,
+      "own": 75,
+      "best": 93,
+      "perSec": 400,
+      "rank": "19/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 93,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 79,
+      "own": 97,
+      "best": 98,
+      "perSec": 471,
+      "rank": "10/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 59,
+      "own": 83,
+      "best": 97,
+      "perSec": 410,
+      "rank": "16/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 86,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 44,
+      "own": 68,
+      "best": 96,
+      "perSec": 349,
+      "rank": "14/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 78,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 92,
+      "own": 93,
+      "best": 97,
+      "perSec": 757,
+      "rank": "7/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 77,
+      "own": 80,
+      "best": 97,
+      "perSec": 421,
+      "rank": "16/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 81,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 95,
+      "own": 92,
+      "best": 96,
+      "perSec": 676,
+      "rank": "8/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 2,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 11/11",
+       "Elixir of the Mongoose 11/11"
+      ]
+     }
+    },
+    "used": {
+     "explosive: Goblin Sapper Charge": 2,
+     "utility: Tranquilizing Shot": 5,
+     "raid debuff: Hunter's Mark": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B",
+    "verdict": "5 Magmadar tranqs, parse 95 on Ragnaros",
+    "summary": "5 Tranquilizing Shots over the two Magmadar pulls. Seventh on Golemagg (92), eighth on Ragnaros (95). Average 75, your usual. Garr (19th) and Sulfuron (14th, 44) were weak. No deaths.",
+    "good": [
+     {
+      "title": "Magmadar",
+      "text": "5 Tranquilizing Shots.",
+      "boss": 50664
+     },
+     {
+      "title": "Ragnaros",
+      "text": "Parse 95.",
+      "boss": 50672
+     }
+    ],
+    "fix": [
+     {
+      "title": "Garr",
+      "impact": "low",
+      "boss": 50666,
+      "text": "19th, parse 57."
+     }
+    ],
+    "bosses": {
+     "50664": {
+      "tone": "good",
+      "text": "5 tranqs."
+     }
+    }
+   }
+  },
+  "Tanknarok": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 16,
+    "ownAvgParseBefore": 26,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 7,
+      "own": 18,
+      "best": 65,
+      "perSec": 187,
+      "rank": "18/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 63,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 27,
+      "own": 26,
+      "best": 60,
+      "perSec": 453,
+      "rank": "18/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 94,
+      "activeMedian": 94,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 6,
+      "own": 17,
+      "best": 41,
+      "perSec": 157,
+      "rank": "21/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 24,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 12,
+      "own": 16,
+      "best": 61,
+      "perSec": 299,
+      "rank": "22/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 84,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 21,
+      "own": 18,
+      "best": 70,
+      "perSec": 248,
+      "rank": "22/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 54,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 18,
+      "own": 31,
+      "best": 69,
+      "perSec": 300,
+      "rank": "20/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 82,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 9,
+      "own": 17,
+      "best": 43,
+      "perSec": 244,
+      "rank": "20/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 65,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 14,
+      "own": 25,
+      "best": 55,
+      "perSec": 364,
+      "rank": "21/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 91,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 9,
+      "own": 15,
+      "best": 41,
+      "perSec": 228,
+      "rank": "18/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 75,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 36,
+      "own": 45,
+      "best": 70,
+      "perSec": 372,
+      "rank": "20/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 81,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 1.7,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 2/11",
+       "Elixir of Fortitude 2/11",
+       "Elixir of the Giants 11/11"
+      ],
+      "food": [
+       "Well Fed 4/11"
+      ]
+     }
+    },
+    "used": {
+     "raid debuff: Sunder Armor": 5
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "F",
+    "verdict": "Parse 16, under 30 on nine bosses",
+    "summary": "Average parse 16 against your usual 26. 22nd on Garr and Geddon, 21st on Gehennas and Golemagg, parse under 30 on nine of ten bosses. Mind-controlled on Lucifron. Seven Infernos and five Lava Bursts. No deaths.",
+    "good": [
+     {
+      "title": "Ragnaros",
+      "text": "Parse 36.",
+      "boss": 50672
+     }
+    ],
+    "fix": [
+     {
+      "title": "Damage",
+      "impact": "high",
+      "text": "Parse under 30 on nine bosses."
+     }
+    ],
+    "bosses": {
+     "50665": {
+      "tone": "bad",
+      "text": "Parse 6."
+     }
+    }
+   }
+  },
+  "Thormund": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 76,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 260,
+      "rank": "8/10 healers",
+      "healShare": 8,
+      "overheal": null,
+      "active": 64,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 129,
+      "rank": "10/11 healers",
+      "healShare": 6,
+      "overheal": null,
+      "active": 37,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 191,
+      "rank": "9/11 healers",
+      "healShare": 6,
+      "overheal": null,
+      "active": 50,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 0,
+      "rank": "11/11 healers",
+      "healShare": 0,
+      "overheal": null,
+      "active": 36,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 166,
+      "rank": "7/11 healers",
+      "healShare": 7,
+      "overheal": null,
+      "active": 50,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 504,
+      "rank": "5/11 healers",
+      "healShare": 10,
+      "overheal": null,
+      "active": 81,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 60,
+      "best": 65,
+      "perSec": 0,
+      "rank": "11/11 healers",
+      "healShare": 0,
+      "overheal": null,
+      "active": 30,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 221,
+      "rank": "8/11 healers",
+      "healShare": 7,
+      "overheal": 48,
+      "active": 78,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 302,
+      "rank": "8/11 healers",
+      "healShare": 8,
+      "overheal": 42,
+      "active": 67,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": 75,
+      "best": 86,
+      "perSec": 185,
+      "rank": "9/11 healers",
+      "healShare": 7,
+      "overheal": null,
+      "active": 38,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 1.8,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 11/11"
+      ],
+      "food": [
+       "Well Fed 3/11",
+       "Blessed Sunfruit Juice 6/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Fear Ward": 6
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Sayge's Dark Fortune of Intelligence"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar",
+       "Sayge's Dark Fortune of Intelligence"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B",
+    "verdict": "168 dispels, the most, nothing on Garr and Sulfuron",
+    "summary": "168 dispels, the most in the raid: 55 Incite Flames, 51 Immolates, 18 Ancient Dreads. Fifth of the healers on Shazzrah. No healing in the log on Garr or Sulfuron, ninth or tenth on three more. 11 Lava Bomb fire hits on the Magmadar wipe.",
+    "good": [
+     {
+      "title": "Dispels",
+      "text": "168, the most in the raid."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Garr and Sulfuron",
+      "impact": "medium",
+      "text": "No healing in the log on either."
+     },
+     {
+      "title": "Magmadar",
+      "impact": "low",
+      "boss": 50664,
+      "text": "11 Lava Bomb fire hits on the wipe."
+     }
+    ],
+    "bosses": {
+     "50666": {
+      "tone": "bad",
+      "text": "No healing."
+     }
+    }
+   }
+  },
+  "Tochopolvo": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 80,
+    "ownAvgParseBefore": 70,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 87,
+      "own": 84,
+      "best": 97,
+      "perSec": 1167,
+      "rank": "2/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 89,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 84,
+      "own": 86,
+      "best": 99,
+      "perSec": 1075,
+      "rank": "1/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 90,
+      "own": 86,
+      "best": 98,
+      "perSec": 1327,
+      "rank": "2/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 78,
+      "own": 83,
+      "best": 98,
+      "perSec": 844,
+      "rank": "3/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 81,
+      "own": 85,
+      "best": 99,
+      "perSec": 654,
+      "rank": "2/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 75,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 81,
+      "own": 77,
+      "best": 95,
+      "perSec": 1136,
+      "rank": "3/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 61,
+      "own": 88,
+      "best": 98,
+      "perSec": 653,
+      "rank": "3/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 80,
+      "own": 84,
+      "best": 99,
+      "perSec": 1050,
+      "rank": "3/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 86,
+      "own": 83,
+      "best": 97,
+      "perSec": 1034,
+      "rank": "1/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 72,
+      "own": 85,
+      "best": 97,
+      "perSec": 701,
+      "rank": "7/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 1
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "0:49",
+      "by": "Melee",
+      "killer": "Magmadar"
+     },
+     {
+      "boss": "Ragnaros",
+      "id": 50672,
+      "pull": "1 (kill)",
+      "at": "0:53",
+      "by": "Melee",
+      "killer": "Ragnaros"
+     }
+    ],
+    "consumes": {
+     "perPull": 3.2,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 11/11"
+      ],
+      "food": [
+       "Well Fed 10/11",
+       "Blessed Sunfruit 1/11"
+      ],
+      "juju": [
+       "Juju Power 11/11"
+      ],
+      "drink": [
+       "Winterfall Firewater 2/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mighty Rage Potion": 7,
+     "explosive: Goblin Sapper Charge": 2,
+     "explosive: Dense Dynamite": 3,
+     "utility: Challenging Shout": 1,
+     "potion: Limited Invulnerability Potion": 1,
+     "potion: Free Action Potion": 1,
+     "raid debuff: Sunder Armor": 101
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "A-",
+    "verdict": "First on Magmadar and Majordomo, second on three",
+    "summary": "First on Magmadar and Majordomo (1034/s), second on Lucifron, Gehennas (1327/s) and Geddon, third on Garr, Shazzrah, Sulfuron and Golemagg. Average 80 against your usual 70. Died twice: to Magmadar on the wipe and to Ragnaros' melee at 0:52.",
+    "good": [
+     {
+      "title": "Majordomo",
+      "text": "First, 1034/s.",
+      "boss": 50671
+     },
+     {
+      "title": "Gehennas",
+      "text": "Second, 1327/s.",
+      "boss": 50665
+     }
+    ],
+    "fix": [
+     {
+      "title": "Ragnaros",
+      "impact": "medium",
+      "boss": 50672,
+      "text": "Killed by Ragnaros' melee at 0:52."
+     }
+    ],
+    "bosses": {
+     "50671": {
+      "tone": "good",
+      "text": "First."
+     },
+     "50672": {
+      "tone": "bad",
+      "text": "Killed by Ragnaros."
+     }
+    }
+   }
+  },
+  "Wellan": {
+   "stats": {
+    "class": "Warrior",
+    "role": "tank",
+    "avgParse": 41,
+    "ownAvgParseBefore": 67,
+    "raidMedianParse": 59,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 30,
+      "own": 54,
+      "best": 70,
+      "perSec": 257,
+      "rank": "4/4 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 88,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 54,
+      "own": 39,
+      "best": 70,
+      "perSec": 659,
+      "rank": "9/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 19,
+      "own": 56,
+      "best": 60,
+      "perSec": 168,
+      "rank": "3/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 72,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 42,
+      "own": 69,
+      "best": 91,
+      "perSec": 235,
+      "rank": "3/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 73,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 41,
+      "own": null,
+      "best": null,
+      "perSec": 242,
+      "rank": "1/2 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 77,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 37,
+      "own": 40,
+      "best": 57,
+      "perSec": 499,
+      "rank": "13/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 30,
+      "own": 62,
+      "best": 85,
+      "perSec": 193,
+      "rank": "3/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 71,
+      "activeMedian": 84,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 71,
+      "own": 65,
+      "best": 87,
+      "perSec": 489,
+      "rank": "2/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 95,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 59,
+      "own": 62,
+      "best": 81,
+      "perSec": 305,
+      "rank": "3/3 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 87,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 25,
+      "own": 55,
+      "best": 93,
+      "perSec": 300,
+      "rank": "22/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 100,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:01",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 1.5,
+     "roleMedian": 2.2,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Elixir of the Mongoose 2/11",
+       "Elixir of Fortitude 2/11",
+       "Elixir of the Giants 2/11",
+       "Greater Armor 2/11",
+       "Mighty Troll's Blood Elixir 2/11"
+      ],
+      "food": [
+       "Well Fed 2/11"
+      ],
+      "zanza": [
+       "Spirit of Zanza 2/11"
+      ],
+      "drink": [
+       "Gordok Green Grog 2/11"
+      ]
+     }
+    },
+    "used": {
+     "explosive: Dense Dynamite": 3,
+     "utility: Challenging Shout": 1,
+     "potion: Limited Invulnerability Potion": 1,
+     "raid debuff: Sunder Armor": 167,
+     "raid debuff: Demoralizing Shout": 5
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "D",
+    "verdict": "Parse 41 against your usual 67",
+    "summary": "Tanked Geddon, Golemagg (71) and Majordomo. Average 41 against your usual 67, parse 19 on Gehennas and 25 on Ragnaros (22nd on damage). Eight Inferno hits on Geddon. Died on the Magmadar wipe.",
+    "good": [
+     {
+      "title": "Golemagg",
+      "text": "Off-tank, parse 71.",
+      "boss": 50670
+     }
+    ],
+    "fix": [
+     {
+      "title": "Average parse",
+      "impact": "high",
+      "text": "41 against your usual 67."
+     },
+     {
+      "title": "Geddon",
+      "impact": "low",
+      "boss": 50668,
+      "text": "Eight Inferno hits."
+     }
+    ],
+    "bosses": {
+     "50665": {
+      "tone": "bad",
+      "text": "Parse 19."
+     }
+    }
+   }
+  },
+  "Youlloveme": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 72,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 301,
+      "rank": "6/10 healers",
+      "healShare": 10,
+      "overheal": null,
+      "active": 90,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 392,
+      "rank": "1/11 healers",
+      "healShare": 18,
+      "overheal": 47,
+      "active": 72,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 580,
+      "rank": "1/11 healers",
+      "healShare": 17,
+      "overheal": 50,
+      "active": 72,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 267,
+      "rank": "1/11 healers",
+      "healShare": 18,
+      "overheal": 63,
+      "active": 88,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 498,
+      "rank": "1/11 healers",
+      "healShare": 20,
+      "overheal": 38,
+      "active": 83,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 877,
+      "rank": "1/11 healers",
+      "healShare": 17,
+      "overheal": 54,
+      "active": 100,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 60,
+      "best": 60,
+      "perSec": 226,
+      "rank": "1/11 healers",
+      "healShare": 20,
+      "overheal": 72,
+      "active": 53,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 75,
+      "best": 80,
+      "perSec": 440,
+      "rank": "1/11 healers",
+      "healShare": 14,
+      "overheal": 58,
+      "active": 95,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 590,
+      "rank": "1/11 healers",
+      "healShare": 15,
+      "overheal": 56,
+      "active": 87,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 427,
+      "rank": "1/11 healers",
+      "healShare": 15,
+      "overheal": 55,
+      "active": 56,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 2.5,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 11/11"
+      ],
+      "food": [
+       "Well Fed 9/11"
+      ],
+      "zanza": [
+       "Spirit of Zanza 2/11"
+      ],
+      "drink": [
+       "Kreeg's Stout Beatdown 6/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mana Potion": 2
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": [
+       "Mol'dar's Moxie",
+       "Slip'kik's Savvy",
+       "Rallying Cry of the Dragonslayer",
+       "Spirit of Zandalar"
+      ]
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "S",
+    "verdict": "Top healer on nine of ten bosses and the wipe",
+    "summary": "First of the healers on every boss but Lucifron, from Magmadar to Ragnaros, plus the Magmadar wipe. 20% of the healing on Geddon and Sulfuron. Mind-controlled twice on Lucifron. No deaths.",
+    "good": [
+     {
+      "title": "Nine firsts",
+      "text": "First of the healers on every boss but Lucifron."
+     },
+     {
+      "title": "Magmadar wipe",
+      "text": "The most healing there too.",
+      "boss": 50664
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lucifron",
+      "impact": "low",
+      "boss": 50663,
+      "text": "Sixth of the healers, mind-controlled twice."
+     }
+    ],
+    "bosses": {
+     "50668": {
+      "tone": "good",
+      "text": "First of the healers."
+     }
+    }
+   }
+  },
+  "Yuleblessing": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 69,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 336,
+      "rank": "4/10 healers",
+      "healShare": 11,
+      "overheal": null,
+      "active": 76,
+      "activeMedian": 76,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 239,
+      "rank": "4/11 healers",
+      "healShare": 11,
+      "overheal": 41,
+      "active": 73,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 413,
+      "rank": "2/11 healers",
+      "healShare": 12,
+      "overheal": 47,
+      "active": 91,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 159,
+      "rank": "5/11 healers",
+      "healShare": 11,
+      "overheal": 71,
+      "active": 100,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 300,
+      "rank": "3/11 healers",
+      "healShare": 12,
+      "overheal": 53,
+      "active": 78,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 470,
+      "rank": "6/11 healers",
+      "healShare": 9,
+      "overheal": 51,
+      "active": 87,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": 60,
+      "best": 60,
+      "perSec": 149,
+      "rank": "4/11 healers",
+      "healShare": 13,
+      "overheal": 58,
+      "active": 43,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": 80,
+      "best": 80,
+      "perSec": 326,
+      "rank": "3/11 healers",
+      "healShare": 11,
+      "overheal": 44,
+      "active": 90,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 458,
+      "rank": "4/11 healers",
+      "healShare": 11,
+      "overheal": 41,
+      "active": 67,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": 75,
+      "best": 75,
+      "perSec": 205,
+      "rank": "7/11 healers",
+      "healShare": 7,
+      "overheal": 71,
+      "active": 100,
+      "activeMedian": 70,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0.9,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {
+      "elixir": [
+       "Mageblood Elixir 2/11",
+       "Elixir of Fortitude 2/11"
+      ],
+      "food": [
+       "Well Fed 2/11"
+      ],
+      "drink": [
+       "Gordok Green Grog 2/11",
+       "Kreeg's Stout Beatdown 2/11"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mana Potion": 1,
+     "utility: Fear Ward": 3,
+     "utility: Power Infusion": 2,
+     "explosive: Ez-Thro Dynamite": 2,
+     "potion: Demonic Rune": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "B",
+    "verdict": "Second healer on Gehennas, 35 dispels",
+    "summary": "Second of the healers on Gehennas, third on Geddon and Golemagg, fourth on four more. 35 dispels, 7 Ignite Manas. No deaths.",
+    "good": [
+     {
+      "title": "Gehennas",
+      "text": "Second of the healers.",
+      "boss": 50665
+     },
+     {
+      "title": "Dispels",
+      "text": "35."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Ragnaros",
+      "impact": "low",
+      "boss": 50672,
+      "text": "Seventh of the healers, four Lava Bursts."
+     }
+    ],
+    "bosses": {
+     "50665": {
+      "tone": "good",
+      "text": "Second of the healers."
+     }
+    }
+   }
+  },
+  "Zuzul": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 30,
+    "ownAvgParseBefore": 48,
+    "raidMedianParse": 60,
+    "bosses": [
+     {
+      "id": 50663,
+      "name": "Lucifron",
+      "parse": 34,
+      "own": 40,
+      "best": 78,
+      "perSec": 487,
+      "rank": "13/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 78,
+      "activeMedian": 88,
+      "deaths": 0
+     },
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": 39,
+      "own": 34,
+      "best": 88,
+      "perSec": 545,
+      "rank": "13/26 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 90,
+      "activeMedian": 94,
+      "deaths": 1
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": 16,
+      "own": 19,
+      "best": 57,
+      "perSec": 303,
+      "rank": "16/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 51,
+      "activeMedian": 91,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": 37,
+      "own": 48,
+      "best": 81,
+      "perSec": 526,
+      "rank": "15/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 87,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": 23,
+      "own": 42,
+      "best": 80,
+      "perSec": 264,
+      "rank": "20/24 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 60,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": 27,
+      "own": 20,
+      "best": 59,
+      "perSec": 400,
+      "rank": "17/25 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 77,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": 9,
+      "own": 13,
+      "best": 51,
+      "perSec": 241,
+      "rank": "21/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 62,
+      "activeMedian": 78,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": 24,
+      "own": 27,
+      "best": 81,
+      "perSec": 473,
+      "rank": "18/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 86,
+      "activeMedian": 100,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": 33,
+      "own": 38,
+      "best": 60,
+      "perSec": 449,
+      "rank": "15/22 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 85,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": 57,
+      "own": 55,
+      "best": 71,
+      "perSec": 531,
+      "rank": "16/23 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 90,
+      "activeMedian": 100,
+      "deaths": 0
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Magmadar",
+      "id": 50664,
+      "pull": "1 (wipe at 78%)",
+      "at": "1:20",
+      "by": "Melee",
+      "killer": "Core Hound"
+     }
+    ],
+    "consumes": {
+     "perPull": 0.4,
+     "roleMedian": 1.8,
+     "pulls": 11,
+     "groups": {
+      "juju": [
+       "Juju Power 2/11"
+      ],
+      "elixir": [
+       "Elixir of Fortitude 2/11"
+      ]
+     }
+    },
+    "used": {
+     "utility: Challenging Shout": 1,
+     "potion: Free Action Potion": 1
+    },
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": []
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": []
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "F",
+    "verdict": "Parse 30, two deaths, 24 Lava Bomb hits",
+    "summary": "Average 30 against your usual 48. 21st on Sulfuron (parse 9), 20th on Geddon. 24 Lava Bomb fire hits over the two Magmadar pulls and a death on the wipe. Died to a Firesworn's Eruption on trash.",
+    "good": [
+     {
+      "title": "Ragnaros",
+      "text": "Parse 57.",
+      "boss": 50672
+     }
+    ],
+    "fix": [
+     {
+      "title": "Magmadar",
+      "impact": "high",
+      "boss": 50664,
+      "text": "24 Lava Bomb fire hits, died on the wipe."
+     },
+     {
+      "title": "Sulfuron",
+      "impact": "medium",
+      "boss": 50669,
+      "text": "21st of 22, parse 9."
+     }
+    ],
+    "bosses": {
+     "50664": {
+      "tone": "bad",
+      "text": "24 fire hits."
+     }
+    }
+   }
+  },
+  "Émpala": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": null,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 50664,
+      "name": "Magmadar",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 67,
+      "rank": "11/11 healers",
+      "healShare": 3,
+      "overheal": null,
+      "active": 51,
+      "activeMedian": 72,
+      "deaths": 0
+     },
+     {
+      "id": 50665,
+      "name": "Gehennas",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 181,
+      "rank": "10/11 healers",
+      "healShare": 5,
+      "overheal": 73,
+      "active": 83,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50666,
+      "name": "Garr",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 82,
+      "rank": "8/11 healers",
+      "healShare": 5,
+      "overheal": 88,
+      "active": 93,
+      "activeMedian": 89,
+      "deaths": 0
+     },
+     {
+      "id": 50668,
+      "name": "Baron Geddon",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 41,
+      "rank": "11/11 healers",
+      "healShare": 2,
+      "overheal": null,
+      "active": 51,
+      "activeMedian": 75,
+      "deaths": 0
+     },
+     {
+      "id": 50667,
+      "name": "Shazzrah",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 26,
+      "rank": "10/11 healers",
+      "healShare": 1,
+      "overheal": null,
+      "active": 20,
+      "activeMedian": 83,
+      "deaths": 0
+     },
+     {
+      "id": 50669,
+      "name": "Sulfuron Harbinger",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 4,
+      "rank": "10/11 healers",
+      "healShare": 0,
+      "overheal": null,
+      "active": 26,
+      "activeMedian": 55,
+      "deaths": 0
+     },
+     {
+      "id": 50670,
+      "name": "Golemagg the Incinerator",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 216,
+      "rank": "9/11 healers",
+      "healShare": 7,
+      "overheal": 65,
+      "active": 77,
+      "activeMedian": 86,
+      "deaths": 0
+     },
+     {
+      "id": 50671,
+      "name": "Majordomo Executus",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 164,
+      "rank": "10/11 healers",
+      "healShare": 4,
+      "overheal": 65,
+      "active": 43,
+      "activeMedian": 87,
+      "deaths": 0
+     },
+     {
+      "id": 50672,
+      "name": "Ragnaros",
+      "parse": null,
+      "own": null,
+      "best": null,
+      "perSec": 82,
+      "rank": "11/11 healers",
+      "healShare": 3,
+      "overheal": null,
+      "active": 52,
+      "activeMedian": 70,
+      "deaths": 1
+     }
+    ],
+    "deaths": [
+     {
+      "boss": "Ragnaros",
+      "id": 50672,
+      "pull": "1 (kill)",
+      "at": "0:40",
+      "by": "Lava",
+      "killer": "Environment"
+     }
+    ],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 1.6,
+     "pulls": 11,
+     "groups": {}
+    },
+    "used": {},
+    "worldBuffs": [
+     {
+      "id": 50663,
+      "boss": "Lucifron",
+      "pull": 1,
+      "kill": true,
+      "buffs": null
+     },
+     {
+      "id": 50664,
+      "boss": "Magmadar",
+      "pull": 1,
+      "kill": false,
+      "buffs": null
+     }
+    ]
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:18:13.104Z",
+    "grade": "F",
+    "verdict": "Last of the healers on three bosses, died to lava",
+    "summary": "Last of the healers on Magmadar, Geddon and Ragnaros, tenth on four more, 0 to 7% of the healing. Died to lava at 0:40 on Ragnaros. 14 dispels.",
+    "good": [
+     {
+      "title": "Dispels",
+      "text": "14, 5 Ignite Manas."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Healing share",
+      "impact": "high",
+      "text": "Last or tenth of the healers on seven bosses."
+     },
+     {
+      "title": "Ragnaros",
+      "impact": "medium",
+      "boss": 50672,
+      "text": "Died to lava at 0:40."
+     }
+    ],
+    "bosses": {
+     "50672": {
+      "tone": "bad",
+      "text": "Died to lava."
+     }
+    }
+   }
+  }
+ }
+}
