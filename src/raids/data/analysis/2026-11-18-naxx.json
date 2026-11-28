@@ -1,0 +1,58 @@
+{
+  "night": "2026-11-18-naxx",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "Full clear in 1:49:50 without a wipe, ten bosses without a death",
+  "mvp": {
+    "player": "Corvere",
+    "headline": "12 interrupts, the most in the raid, and a parse over 90 on six bosses",
+    "why": [
+      "12 interrupts, Kel'Thuzad's Frostbolts among them",
+      "Parse 96 on Anub'Rekhan, Patchwerk and the Horsemen, 95 on Maexxna and Thaddius, 93 on Loatheb",
+      "The most damage on Maexxna, second on the Horsemen and Kel'Thuzad"
+    ],
+    "also": [
+      { "player": "Woness", "text": "the most healing on Grobbulus, Thaddius, Gothik (113k) and Sapphiron (222k)" },
+      { "player": "Macharius", "text": "37 of Patchwerk's 53 Hateful Strikes, nobody died" },
+      { "player": "Paiyro", "text": "18 Life Drains removed on Sapphiron, the most, from 69 in all" }
+    ]
+  },
+  "overview": [
+    "15 of 15 in 1:49:50, against a usual 2:11 and the guild's best of 1:44:17. No wipes, and ten bosses went without a death, the Horsemen among them.",
+    "Kel'Thuzad was the messy one: 13 deaths, seven of them in the last 22 seconds, though the kill held.",
+    "30 deaths in all: 13 on Kel'Thuzad, 5 on Sapphiron, 2 on Gothik, one each on Thaddius and Heigan, and 8 on trash."
+  ],
+  "wipes": [],
+  "wentWell": [
+    { "encounterId": 51121, "text": "Four Horsemen in 3:53 without a death, Marks at 12 per raider against a usual 18." },
+    { "encounterId": 51120, "text": "Thaddius in 2:22 (best 2:16), four wrong-side polarity hits all fight, against about 38 on a usual night." },
+    { "encounterId": 51118, "text": "Patchwerk in 2:04 with Macharius on 37 Hateful Strikes and no deaths." },
+    { "encounterId": 51108, "text": "5 of Gluth's 6 Frenzies tranquilized (Lørü 3, Emanuelxxion 2)." }
+  ],
+  "bosses": [
+    { "encounterId": 51107, "name": "Anub'Rekhan", "notes": [ { "tone": "good", "text": "0:55 (median 1:07), no deaths. Tochopolvo top at 147k." } ] },
+    { "encounterId": 51110, "name": "Grand Widow Faerlina", "notes": [ { "tone": "good", "text": "0:52 (median 1:04), no deaths, Yulefuel controlled 4 Worshippers. Eïnherjar top at 126k." } ] },
+    { "encounterId": 51116, "name": "Maexxna", "notes": [ { "tone": "good", "text": "1:06, no deaths. Two Necrotic Poisons cleansed (Sixto, Berluna). Corvere top at 99k." } ] },
+    { "encounterId": 51118, "name": "Patchwerk", "notes": [ { "tone": "good", "text": "2:04 (median 2:27), no deaths. Hateful Strikes: Macharius 37, Birkler 14, Shadowtelios 2." } ] },
+    { "encounterId": 51111, "name": "Grobbulus", "notes": [
+      { "tone": "good", "text": "1:19 (median 1:34), no deaths. Sixto dispelled all 6 Mutating Injections." },
+      { "tone": "info", "text": "Slime Stream did 42k to the raid, which a usual kill doesn't show." }
+    ] },
+    { "encounterId": 51108, "name": "Gluth", "notes": [ { "tone": "good", "text": "1:01 (median 1:14), no deaths, 5 of 6 Frenzies tranquilized." } ] },
+    { "encounterId": 51120, "name": "Thaddius", "notes": [
+      { "tone": "good", "text": "2:22. Four wrong-side hits, two of them Birkler's." },
+      { "tone": "info", "text": "Osinir died to Thaddius' melee at 1:35, the only death. The log credits Osinir with 1.1M on the fight, most likely the fire mages' shared Ignite, which counts for its owner; Ignite threat is the usual reason a mage gets hit by the boss." }
+    ] },
+    { "encounterId": 51113, "name": "Instructor Razuvious", "notes": [ { "tone": "good", "text": "1:42 (median 1:50), no deaths. Mornie and Yulefuel controlled the Understudies." } ] },
+    { "encounterId": 51109, "name": "Gothik the Harvester", "notes": [ { "tone": "info", "text": "5:08. Mercîless died to a Spectral Horse at 3:42 and Apoutchou to a Spectral Death Knight's Arcane Explosion at 3:52; Evábaum brought Apoutchou back with Rebirth. Woness healed 113k." } ] },
+    { "encounterId": 51121, "name": "The Four Horsemen", "notes": [ { "tone": "good", "text": "3:53 (best 3:43, median 5:13), no deaths. Utzemekanism top at 166k." } ] },
+    { "encounterId": 51117, "name": "Noth the Plaguebringer", "notes": [ { "tone": "good", "text": "1:08, no deaths. 20 curses removed (Orbywan 5, Paiyro 4)." } ] },
+    { "encounterId": 51112, "name": "Heigan the Unclean", "notes": [ { "tone": "info", "text": "1:12 (median 1:27). Birkler died to Heigan's melee at 1:03, the only death. 35 Decrepit Fevers cured, Favorite 13." } ] },
+    { "encounterId": 51115, "name": "Loatheb", "notes": [ { "tone": "good", "text": "2:50 (median 3:08), no deaths. Spores spread over 25 raiders. Only two Shadow Protection Potions, against about 16 on a usual kill." } ] },
+    { "encounterId": 51119, "name": "Sapphiron", "notes": [ { "tone": "info", "text": "3:57 (median 3:49), 5 deaths: Mercîless to Sapphiron's melee at 0:19, Osinir to Icebolt at 0:50, Eïnherjar to Frost Breath at 1:00, Favorite at 2:56 and Berluna to Cleave at 3:50. 69 Life Drains removed (Paiyro 18, Utzemekanism 16)." } ] },
+    { "encounterId": 51114, "name": "Kel'Thuzad", "notes": [
+      { "tone": "bad", "text": "3:27 (median 3:01), 13 deaths. Shadowtelios to Frost Blast at 1:14, then Evábaum, Cassira and Daga in Shadow Fissures between 2:19 and 2:34. From 3:05 seven more died in 19 seconds, four of them healers, three to Guardians of Icecrown (Woness, Yulefuel, Makkeren)." },
+      { "tone": "info", "text": "9 Shackle Undead cast, against about 17 on a usual kill. 20 Frostbolts interrupted, Rannek 4. Rannek top at 233k." }
+    ] }
+  ]
+}

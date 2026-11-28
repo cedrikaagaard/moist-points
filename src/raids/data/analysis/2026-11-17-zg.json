@@ -1,0 +1,41 @@
+{
+  "night": "2026-11-17-zg",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "Zul'Gurub in 40:27, 59 seconds off the guild's best, with a Venoxis record",
+  "mvp": {
+    "player": "Tochopolvo",
+    "headline": "the most damage on five of the nine bosses while also tanking",
+    "why": [
+      "First on Jeklik, Venoxis, Mandokir (68k), Edge of Madness and Thekal (60k)",
+      "Parse 97 on Mandokir, 96 on Jeklik, 95 on Venoxis",
+      "No deaths"
+    ],
+    "also": [
+      { "player": "Yuleblessing", "text": "the most healing on six bosses, 52k on Hakkar" },
+      { "player": "Bonjour", "text": "74 dispels, almost twice the next healer" },
+      { "player": "Fluffycatto", "text": "the most damage on Jin'do and 4 interrupts, the most" }
+    ]
+  },
+  "overview": [
+    "Nine kills on nine pulls in 40:27, against a usual 52:23 and the guild's best of 39:28. High Priest Venoxis fell in 0:35, a second faster than the guild had managed before.",
+    "Seven deaths: Dramima to Mandokir's Guillotine, Alanakos and Shadowtelia on Hakkar, and four on trash in one pull of Razzashi Adders and Gurubashi Headhunters. Onyxia followed an hour later."
+  ],
+  "wipes": [],
+  "wentWell": [
+    { "encounterId": 50784, "text": "High Priest Venoxis in 0:35, a new guild best, with poison cloud hits at under half the usual rate." },
+    { "encounterId": 50791, "text": "Arlokk in 0:25 (best 0:23), no deaths." },
+    { "encounterId": 50785, "text": "Jeklik in 0:40 (best 0:38), no deaths." }
+  ],
+  "bosses": [
+    { "encounterId": 50785, "name": "High Priestess Jeklik", "notes": [ { "tone": "good", "text": "0:40 (median 0:52), no deaths. Tochopolvo top at 42k." } ] },
+    { "encounterId": 50784, "name": "High Priest Venoxis", "notes": [ { "tone": "good", "text": "0:35, a guild best, no deaths. The Holy Wrath chain hit one raider (Macharius), against about ten on a usual kill." } ] },
+    { "encounterId": 50786, "name": "High Priestess Mar'li", "notes": [ { "tone": "info", "text": "0:48 (median 0:57), no deaths. Drain Life healed Mar'li for 88k, almost four times the usual amount. Alanakos top at 46k." } ] },
+    { "encounterId": 50787, "name": "Bloodlord Mandokir", "notes": [ { "tone": "info", "text": "1:00 (best 0:57). Dramima died to Guillotine at 0:26, the only death. Gaze went on Dramima, Wizness and Shadowtelia." } ] },
+    { "encounterId": 50788, "name": "Edge of Madness", "notes": [ { "tone": "info", "text": "0:50 (median 0:48), no deaths. Tochopolvo top at 33k." } ] },
+    { "encounterId": 50789, "name": "High Priest Thekal", "notes": [ { "tone": "good", "text": "1:18 (median 1:33), no deaths. Tochopolvo top at 60k." } ] },
+    { "encounterId": 50791, "name": "High Priestess Arlokk", "notes": [ { "tone": "good", "text": "0:25, no deaths. Macharius top at 33k." } ] },
+    { "encounterId": 50792, "name": "Jin'do the Hexxer", "notes": [ { "tone": "info", "text": "0:38 (median 0:49), no deaths. One Delusion removed (Orbywan), against about five on a usual kill." } ] },
+    { "encounterId": 50793, "name": "Hakkar", "notes": [ { "tone": "info", "text": "2:11 (median 2:12). Alanakos died to Hakkar's melee at 1:30 and Shadowtelia to a Son of Hakkar at 1:35. Macharius and Tochopolvo were mind-controlled three times each." } ] }
+  ]
+}

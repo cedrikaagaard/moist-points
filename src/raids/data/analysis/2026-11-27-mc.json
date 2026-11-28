@@ -1,0 +1,64 @@
+{
+  "night": "2026-11-27-mc",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "Molten Core in 32:09 to close a three-raid night, ten kills on ten pulls",
+  "mvp": {
+    "player": "Pwnz",
+    "headline": "top five on damage on nine of the ten bosses, first on Geddon and Golemagg",
+    "why": [
+      "First on Baron Geddon (51k) and Golemagg (72k), second on Magmadar, Garr, Sulfuron and Majordomo, third on Lucifron and Ragnaros",
+      "No deaths",
+      "Tanked in Ahn'Qiraj earlier the same night and still did the most damage on three bosses there"
+    ],
+    "also": [
+      { "player": "Orbywan", "text": "24 curses removed: 9 Lucifron's, 8 Gehennas', 7 Shazzrah's, plus the most damage on Majordomo (78k)" },
+      { "player": "Allipalli", "text": "95 dispels, the most in the raid, 13 of them Ignite Manas on Geddon" },
+      { "player": "Gertggs", "text": "the most damage on Lucifron, Magmadar and Ragnaros, top five on all ten bosses" }
+    ]
+  },
+  "overview": [
+    "The last of three raids that night, after Ahn'Qiraj and Blackwing Lair. Molten Core took 32:09 for ten kills on ten pulls, against a usual 44:48 and the guild's best of 29:44.",
+    "Nine deaths: Taurenlover and Bruceli to Inferno on Geddon, Toasteywar, Shaaw and Roguina to Arcane Explosion on Shazzrah, and four on trash."
+  ],
+  "wipes": [],
+  "wentWell": [
+    { "encounterId": 50664, "text": "Magmadar's Lava Bomb fire hit two raiders, against about two hits per raider on a usual kill. Both Frenzies tranquilized by Emanuelxxion." },
+    { "encounterId": 50663, "text": "21 Impending Dooms dispelled and 17 Lucifron's Curses removed (Orbywan 9) on a 0:31 kill." },
+    { "encounterId": 50669, "text": "Sulfuron in 0:35 (best 0:33, median 0:50), 4 priest heals kicked." },
+    { "encounterId": 50671, "text": "Majordomo in 0:45 (median 1:08), no deaths." }
+  ],
+  "bosses": [
+    { "encounterId": 50663, "name": "Lucifron", "notes": [
+      { "tone": "good", "text": "0:31 (median 0:36), no deaths. Toasteywar, Alanakos and Tochopolvo were mind-controlled once each." }
+    ] },
+    { "encounterId": 50664, "name": "Magmadar", "notes": [
+      { "tone": "good", "text": "0:42 (median 0:47), no deaths. Gertggs top at 55k." }
+    ] },
+    { "encounterId": 50665, "name": "Gehennas", "notes": [
+      { "tone": "info", "text": "0:31 (median 0:32), no deaths. 12 Gehennas' Curses removed (Orbywan 8, Phemme 4). Rain of Fire hit 33 raiders, slightly over the usual rate, mostly healers." }
+    ] },
+    { "encounterId": 50666, "name": "Garr", "notes": [
+      { "tone": "good", "text": "0:37 (median 0:47), no deaths. Tochopolvo top at 51k." }
+    ] },
+    { "encounterId": 50668, "name": "Baron Geddon", "notes": [
+      { "tone": "bad", "text": "0:49 (median 0:46). Taurenlover and Bruceli died to Inferno at 0:47 and 0:48. Inferno hits ran at about 1.5 times the usual rate, and Daga's two Living Bombs caught ten others." },
+      { "tone": "info", "text": "31 Ignite Manas dispelled (Allipalli 13). The log also has 50k from Flames, Pyroclast Barrage and Fire Shield, which a usual Geddon kill doesn't show." }
+    ] },
+    { "encounterId": 50667, "name": "Shazzrah", "notes": [
+      { "tone": "bad", "text": "0:18 (median 0:21), but three deaths to Arcane Explosion: Toasteywar and Shaaw at 0:11, Roguina at 0:16. All 7 Shazzrah's Curses removed by Orbywan." }
+    ] },
+    { "encounterId": 50669, "name": "Sulfuron Harbinger", "notes": [
+      { "tone": "good", "text": "0:35, no deaths, 4 priest heals interrupted. Tochopolvo top at 44k." }
+    ] },
+    { "encounterId": 50670, "name": "Golemagg the Incinerator", "notes": [
+      { "tone": "good", "text": "0:51 (median 0:54), no deaths. Pwnz top at 72k." }
+    ] },
+    { "encounterId": 50671, "name": "Majordomo Executus", "notes": [
+      { "tone": "info", "text": "0:45, no deaths. Blast Wave did 50k to the raid, four times the usual rate. Orbywan top at 78k." }
+    ] },
+    { "encounterId": 50672, "name": "Ragnaros", "notes": [
+      { "tone": "good", "text": "0:52 (median 1:08), no deaths. Lava Burst hits a little under the usual rate. Gertggs top at 68k." }
+    ] }
+  ]
+}

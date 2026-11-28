@@ -1,0 +1,49 @@
+{
+  "night": "2026-11-17-ony",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "Onyxia in 3:22 with no deaths, an hour after Zul'Gurub",
+  "mvp": {
+    "player": "Alanakos",
+    "headline": "the most damage, 109k",
+    "why": [
+      "109k, ahead of Fluffycatto and Wizness (103k each)"
+    ],
+    "also": [
+      {
+        "player": "Repentina",
+        "text": "the most healing, 48k, and 3 dispels"
+      },
+      {
+        "player": "Wizness",
+        "text": "parse 96, with Fluffycatto also 96 and Akinf 95"
+      }
+    ]
+  },
+  "overview": [
+    "One pull with 20 raiders, 3:22 against a usual 4:26 and the guild's best of 2:41. No deaths. Fears hit 1.1 per raider against a usual 2.6, and lava cracks at about two thirds of the usual rate."
+  ],
+  "wipes": [],
+  "wentWell": [
+    {
+      "encounterId": 51084,
+      "text": "No deaths, fears at less than half the usual rate."
+    }
+  ],
+  "bosses": [
+    {
+      "encounterId": 51084,
+      "name": "Onyxia",
+      "notes": [
+        {
+          "tone": "good",
+          "text": "3:22 (median 4:26), no deaths. Alanakos top at 109k."
+        },
+        {
+          "tone": "info",
+          "text": "Lava cracks hit 14 raiders 17 times; Wizness, Roguina and Whorm took 2 each."
+        }
+      ]
+    }
+  ]
+}

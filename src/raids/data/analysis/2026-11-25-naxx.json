@@ -1,0 +1,90 @@
+{
+  "night": "2026-11-25-naxx",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "13 bosses in two hours, then three Sapphiron wipes, the last at 13%",
+  "mvp": {
+    "player": "Utzemekanism",
+    "headline": "88 curses removed, the most in the raid, and 29 Life Drains on one Sapphiron pull",
+    "why": [
+      "88 dispels over the night, ahead of Orbywan's 71",
+      "29 of the 82 Life Drains removed on the third Sapphiron pull, twice the next raider",
+      "The most damage on Faerlina, Patchwerk (312k), Thaddius, the Horsemen and Loatheb, though fire mage damage in this log includes the shared Ignite, which counts for its owner"
+    ],
+    "also": [
+      { "player": "Woness", "text": "the most healing on the first two Sapphiron pulls and 256k on the third, 2k behind Yulefuel" },
+      { "player": "Speldosan", "text": "3 of Gluth's 6 Frenzies tranquilized, Emanuelxxion 2 more" },
+      { "player": "Macharius", "text": "31 of Patchwerk's 56 Hateful Strikes, Fenhir the other 25, nobody died" }
+    ]
+  },
+  "overview": [
+    "Thirteen bosses on thirteen pulls, with eight of them killed without a death. Thaddius took 2:41 against a usual 3:50, and Heigan saw one Eruption hit all fight.",
+    "Sapphiron then wiped three times: once after 1:35, once at 62% and once at 13%, and Kel'Thuzad wasn't pulled. 62 of the night's 83 deaths came on those three pulls.",
+    "Outside Sapphiron: 8 deaths on the Horsemen, 3 on Razuvious, one each on Gothik, Thaddius and Noth, and 7 on trash."
+  ],
+  "wipes": [
+    {
+      "encounterId": 51119,
+      "pull": 1,
+      "title": "Sapphiron, pull 1",
+      "whatHappened": "Pastik died to Chill in the blizzard at 0:23. At 1:12 a Frost Breath killed Birkler and Soulchained, then Corvere and Fenhir died to Sapphiron's melee and Yulefuel to Frost Aura by 1:23. The pull ended at 1:35 with 9 dead.",
+      "likelyCause": "Two tanks dead by 1:23, Birkler in the breath and Fenhir to melee, with Sapphiron then hitting whoever was in front.",
+      "evidence": [
+        "4 deaths to Sapphiron's melee, against 0.1 on a usual kill",
+        "Birkler and Soulchained both caught by the first Frost Breath"
+      ],
+      "avoid": "Everyone, tanks included, behind an ice block before the breath lands."
+    },
+    {
+      "encounterId": 51119,
+      "pull": 2,
+      "title": "Sapphiron, pull 2 (62%)",
+      "whatHappened": "One Frost Breath at 1:08 killed Macharius, Birkler, Clownbaby and Thornhild, and caught Amima too. With two tanks gone the raid fell apart: 25 deaths by 2:27.",
+      "likelyCause": "The breath again. Five raiders were caught in it, and two of them were tanks.",
+      "evidence": [
+        "5 deaths to Frost Breath, against 1.4 on a usual kill",
+        "Raid damage 8.5k a second, 60% of a usual kill",
+        "3 deaths to Life Drain"
+      ],
+      "avoid": "The same as pull 1: ice blocks called early and checked, tanks moving behind one with the raid."
+    },
+    {
+      "encounterId": 51119,
+      "pull": 3,
+      "title": "Sapphiron, pull 3 (13%)",
+      "whatHappened": "The breaths were survived this time, but the fight went on for 5:29 and the raid wore down: Clownbaby, Bruceli and Soulchained to Life Drain, Tochopolvo and Foggiie to Chill, Orbywan to Frost Aura, then the tanks Fenhir at 3:45 and Mercîless at 4:29. 28 dead when it ended with Sapphiron on 13%.",
+      "likelyCause": "Life Drain. 82 were removed, the most of the night, but 11 raiders still died to it, and it healed Sapphiron for 219k against a usual 56k. With raid damage at 64% of a usual kill, the fight ran long enough for Frost Aura to take 11 more.",
+      "evidence": [
+        "11 deaths to Life Drain and 11 to Frost Aura, against 0.7 and 3.6 on a usual kill",
+        "Sapphiron healed 219k by Life Drain",
+        "Life Drains removed by Utzemekanism 29, Paiyro and Skoomael 14 each, Orbywan 10"
+      ],
+      "avoid": "More decursers assigned to Life Drain, so each wave is cleared before it ticks, and the healing it feeds Sapphiron stops."
+    }
+  ],
+  "wentWell": [
+    { "encounterId": 51120, "text": "Thaddius in 2:41 (median 3:50), wrong-side polarity hits at half the usual rate and one death." },
+    { "encounterId": 51112, "text": "Heigan in 1:20 without a death and one Eruption hit (Clownbaby), against about 29 on a usual kill." },
+    { "encounterId": 51107, "text": "Anub'Rekhan in 0:57 with Impale hitting 4 raiders, against about 40 usually." },
+    { "encounterId": 51108, "text": "5 of Gluth's 6 Frenzies tranquilized (Speldosan 3, Emanuelxxion 2)." }
+  ],
+  "bosses": [
+    { "encounterId": 51107, "name": "Anub'Rekhan", "notes": [ { "tone": "good", "text": "0:57 (median 1:07), no deaths. Farlopo top at 138k." } ] },
+    { "encounterId": 51110, "name": "Grand Widow Faerlina", "notes": [ { "tone": "good", "text": "0:49 (best 0:47), no deaths. Yulefuel controlled 4 Worshippers. Rain of Fire hits at about two thirds of the usual rate." } ] },
+    { "encounterId": 51116, "name": "Maexxna", "notes": [ { "tone": "good", "text": "1:07, no deaths. Six raiders webbed, one Necrotic Poison cleansed (Naturelocks). Gertggs top at 99k." } ] },
+    { "encounterId": 51118, "name": "Patchwerk", "notes": [ { "tone": "good", "text": "2:09 (median 2:27), no deaths. Macharius took 31 Hateful Strikes and Fenhir 25." } ] },
+    { "encounterId": 51111, "name": "Grobbulus", "notes": [ { "tone": "good", "text": "1:29, no deaths. All 7 Mutating Injections dispelled (Sixto 4, Skwisgaar 3), poison cloud hits at a fifth of the usual rate." } ] },
+    { "encounterId": 51108, "name": "Gluth", "notes": [ { "tone": "good", "text": "0:59 (median 1:14), no deaths, 5 of 6 Frenzies tranquilized." } ] },
+    { "encounterId": 51120, "name": "Thaddius", "notes": [
+      { "tone": "good", "text": "2:41 (median 3:50). The only death was Emanuelxxion at 2:37, to a Negative Charge from Clownbaby; Emanuelxxion was on the wrong side 4 times of the raid's 19." },
+      { "tone": "info", "text": "The log credits Utzemekanism with 712k, most likely including the fire mages' shared Ignite, which counts for its owner." }
+    ] },
+    { "encounterId": 51113, "name": "Instructor Razuvious", "notes": [ { "tone": "bad", "text": "1:53 (median 1:49), 3 deaths. Razuvious hit Sabrina with Unbalancing Strike at 0:10 and killed Snotspat with melee at 1:12, so he got off the Understudies at least twice. Yulefuel died to Disrupting Shout at 0:27." } ] },
+    { "encounterId": 51109, "name": "Gothik the Harvester", "notes": [ { "tone": "info", "text": "5:06. Yulefuel died to an Unrelenting Death Knight at 2:47 and got a Rebirth from Skoomael. Paiyro top at 112k." } ] },
+    { "encounterId": 51121, "name": "The Four Horsemen", "notes": [ { "tone": "info", "text": "4:09 (median 5:13), 8 deaths: Yulefuel and Eïnherjar in Void Zones, Daga, Paiyro and Clownbaby to Marks, and Speldosan, Pastik and Sandomin to Zeliek's Holy Wrath, against under one Holy Wrath death on a usual kill." } ] },
+    { "encounterId": 51117, "name": "Noth the Plaguebringer", "notes": [ { "tone": "good", "text": "1:07 (median 1:21). All 37 curses removed (Orbywan 8, Skoomael and Utzemekanism 7). Paiyro died to Noth's melee at 0:37." } ] },
+    { "encounterId": 51112, "name": "Heigan the Unclean", "notes": [ { "tone": "good", "text": "1:20, no deaths, 37 Decrepit Fevers cured (Skwisgaar and Foggiie 9 each)." } ] },
+    { "encounterId": 51115, "name": "Loatheb", "notes": [ { "tone": "good", "text": "2:51 (median 3:08), no deaths. 14 Shadow Protection Potions, spores spread over 25 raiders." } ] },
+    { "encounterId": 51119, "name": "Sapphiron", "notes": [ { "tone": "bad", "text": "Three wipes: Frost Breath killed two tanks on each of the first two pulls, and Life Drain wore the third down at 13%. See the wipes above." } ] }
+  ]
+}

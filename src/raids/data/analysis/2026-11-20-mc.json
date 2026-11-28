@@ -1,0 +1,80 @@
+{
+  "night": "2026-11-20-mc",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "Molten Core in 48:29, after a Magmadar wipe with Core Hounds in the fight",
+  "mvp": {
+    "player": "Youlloveme",
+    "headline": "the most healing on nine of the ten kills and on the Magmadar wipe",
+    "why": [
+      "First on every boss but Lucifron, from 13k on Garr to 41k on Majordomo",
+      "67k on the Magmadar wipe, 13k ahead of the next healer",
+      "Also the most healing on seven of the nine Ahn'Qiraj bosses earlier that night"
+    ],
+    "also": [
+      { "player": "Gertggs", "text": "the most damage on Gehennas, Garr, Sulfuron, Golemagg and Ragnaros" },
+      { "player": "Thormund", "text": "168 dispels, the most in the raid, ahead of Amima's 129" },
+      { "player": "Speldosan", "text": "5 Tranquilizing Shots over the two Magmadar pulls" }
+    ]
+  },
+  "overview": [
+    "The last of three raids that night, after Ahn'Qiraj and Blackwing Lair. Molten Core took 48:29 for ten kills on eleven pulls, against a usual 44:47 and the guild's best of 29:44.",
+    "21 of the 30 deaths came on the first Magmadar pull, which had Core Hounds in it. Otherwise: three on Ragnaros, one on Geddon and five on trash.",
+    "Most kills after the wipe ran slower than usual, with raid damage at 74 to 84% of a usual kill on Sulfuron, Geddon and Golemagg."
+  ],
+  "wipes": [
+    {
+      "encounterId": 50664,
+      "pull": 1,
+      "title": "Magmadar, pull 1 (78%)",
+      "whatHappened": "Core Hounds were in the fight from the start: one killed Aurill at 0:09 and another killed Mercîless, a tank, at 0:47. Wellan, Birkler and Macharius followed by 1:14, and with no tanks left 17 raiders died to melee. The pull ended at 1:36 with Magmadar on 78%.",
+      "likelyCause": "A Core Hound pack pulled with the boss. Their Serrated Bite did 193k, where a usual Magmadar kill has almost none, and the tanks went down to hounds and boss together.",
+      "evidence": [
+        "Serrated Bite 193k, 39% of all damage taken",
+        "17 deaths to melee, against none on a usual kill, four of them tanks",
+        "178 Lava Bomb fire hits, three times the usual rate (Labwar 33)",
+        "Raid damage 6.7k a second, 38% of a usual kill"
+      ],
+      "avoid": "The hound packs near Magmadar cleared, or pulled away, before the boss."
+    }
+  ],
+  "wentWell": [
+    { "encounterId": 50663, "text": "32 Lucifron's Curses removed (Aurill and Feitameita 9 each, Orbywan 8), no deaths." },
+    { "encounterId": 50665, "text": "34 Gehennas' Curses removed, Orbywan 13 of them." },
+    { "encounterId": 50668, "text": "42 Ignite Manas dispelled on Geddon, half again the usual rate, Giggles 11." },
+    { "encounterId": 50669, "text": "6 of 8 Dark Mendings kicked on Sulfuron, Shaaw 2." }
+  ],
+  "bosses": [
+    { "encounterId": 50663, "name": "Lucifron", "notes": [
+      { "tone": "good", "text": "0:38 (median 0:36), no deaths. Daga top at 47k. Youlloveme was mind-controlled twice." }
+    ] },
+    { "encounterId": 50664, "name": "Magmadar", "notes": [
+      { "tone": "bad", "text": "Pull 1 wiped at 78% with Core Hounds in the fight. See the wipe above." },
+      { "tone": "info", "text": "Pull 2: 0:56 (median 0:47), no deaths. Lava Breath still did 41k and Serrated Bite 21k. 3 Frenzies, 2 tranquilized by Speldosan." }
+    ] },
+    { "encounterId": 50665, "name": "Gehennas", "notes": [
+      { "tone": "info", "text": "0:33, no deaths. Rain of Fire hit 3.1 per raider, almost twice the usual rate." }
+    ] },
+    { "encounterId": 50666, "name": "Garr", "notes": [
+      { "tone": "info", "text": "0:50 (median 0:46), no deaths. Gertggs top at 44k." }
+    ] },
+    { "encounterId": 50668, "name": "Baron Geddon", "notes": [
+      { "tone": "info", "text": "0:56 (median 0:46). Aranthir, one of the three Living Bombs, died to falling damage at 0:22, the only death. Inferno hits at half again the usual rate." }
+    ] },
+    { "encounterId": 50667, "name": "Shazzrah", "notes": [
+      { "tone": "good", "text": "0:23, no deaths. 19 curses removed (Aurill and Feitameita 7, Orbywan 5)." }
+    ] },
+    { "encounterId": 50669, "name": "Sulfuron Harbinger", "notes": [
+      { "tone": "info", "text": "1:10 (median 0:50), no deaths. The priests still healed for 62k from the two Dark Mendings that got through, against a usual 29k. Gertggs top at 57k." }
+    ] },
+    { "encounterId": 50670, "name": "Golemagg the Incinerator", "notes": [
+      { "tone": "good", "text": "1:03 (median 0:54), no deaths. Gertggs top at 73k." }
+    ] },
+    { "encounterId": 50671, "name": "Majordomo Executus", "notes": [
+      { "tone": "good", "text": "1:10 (median 1:08), no deaths. Tochopolvo top at 72k." }
+    ] },
+    { "encounterId": 50672, "name": "Ragnaros", "notes": [
+      { "tone": "info", "text": "1:14 (median 1:08), 3 deaths: Skoomael to Elemental Fire at 0:31, Émpala to a Flame of Ragnaros' Lava at 0:40, Tochopolvo to Ragnaros' melee at 0:52. Macharius took 59 Elemental Fires and Eriathwen 31." }
+    ] }
+  ]
+}

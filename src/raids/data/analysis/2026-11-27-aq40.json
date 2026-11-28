@@ -1,0 +1,78 @@
+{
+  "night": "2026-11-27-aq40",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "Ahn'Qiraj in 1:07:51 to open a three-raid night, with Ouro wiped at 1%",
+  "mvp": {
+    "player": "Youlloveme",
+    "headline": "the most healing on six of the nine kills and on the Ouro wipe",
+    "why": [
+      "First on Skeram, Fankriss, Viscidus (90k), the Twin Emperors, Ouro and C'Thun, where the 86k was 32k ahead of the next healer",
+      "The most healing on the Ouro wipe as well (63k)",
+      "No deaths outside the Ouro wipe"
+    ],
+    "also": [
+      { "player": "Pwnz", "text": "tanked and still did the most damage on Skeram, the Bug Trio (101k) and C'Thun (161k)" },
+      { "player": "Emanuelxxion", "text": "tranquilized both of Huhuran's Frenzies" },
+      { "player": "Dramima", "text": "Rebirth on Macharius after an Eye Beam killed him at 1:43 on C'Thun" }
+    ]
+  },
+  "overview": [
+    "The first of three raids that night, before Blackwing Lair and Molten Core. Nine kills on ten pulls in 1:07:51, against a usual 1:16 and the guild's best of 51:27. Ouro cost the most time: the first pull wiped with him at 1%.",
+    "Skeram, Ouro and C'Thun show no world buffs on anyone (stored in Chronoboons, by the look of it). From the Bug Trio to the Twins, 37 of 38 had Rallying Cry and Spirit of Zandalar.",
+    "46 deaths, 32 of them on the Ouro wipe. Outside it: three on the Ouro kill, three tanks on C'Thun, two on Sartura, one each on Skeram and the Twins, and four on trash."
+  ],
+  "wipes": [
+    {
+      "encounterId": 50716,
+      "pull": 1,
+      "title": "Ouro, pull 1 (1%)",
+      "whatHappened": "Wellan died to Ouro's melee at 0:29. Pwnz followed at 1:33 and Macharius at 1:41, and over the next 17 seconds Ouro killed eight melee damage dealers (Alanakos, Skoomael, Toasteywar, Cokedog, Mercîless, Unknowngirl, Seigliva, Gertggs). At 2:04 one Sand Blast killed five, Bagayaga among them, and the last tanks, Tanknarok and Birkler, were dead by 2:18. The wipe came at 2:30 with Ouro on 1%.",
+      "likelyCause": "Three tanks dead by 1:41, after which Ouro went through the melee. With the boss turning onto new targets, Sand Blast hit 35 raiders, against 6 on the kill.",
+      "evidence": [
+        "16 deaths to Ouro's melee, against 2.4 on a usual kill",
+        "8 deaths to Sand Blast and 6 to Quake, against 1.4 and 0.3 usually",
+        "Quake did 107k damage, three times its usual rate",
+        "Raid damage 13.2k a second, 68% of a usual kill"
+      ],
+      "avoid": "A tank order for Ouro named before the pull, so the next tank picks him up as soon as one dies, and melee stepping out when the boss turns."
+    }
+  ],
+  "wentWell": [
+    { "encounterId": 50710, "text": "All 3 of Yauj's Great Heals interrupted, no deaths on the Bug Trio." },
+    { "encounterId": 50714, "text": "Huhuran in 0:41 without a death, both Frenzies tranquilized by Emanuelxxion." },
+    { "encounterId": 50715, "text": "Twin Emperors in 2:36 against a usual 3:54, Blizzard hits at a third of the usual rate." },
+    { "encounterId": 50717, "text": "C'Thun in 4:32 (median 5:05), Eye Beam hits at a little over half the usual rate." }
+  ],
+  "bosses": [
+    { "encounterId": 50709, "name": "The Prophet Skeram", "notes": [
+      { "tone": "info", "text": "1:00 (median 1:12). 9 of 12 Arcane Explosions kicked, Fluffycatto 3. Bagayaga was the one death at 0:50, to Deep Wounds from a mind-controlled Eduard: Deep Wounds did 21k to the raid, against almost nothing on a usual kill." }
+    ] },
+    { "encounterId": 50710, "name": "Silithid Royalty", "notes": [
+      { "tone": "good", "text": "1:00 (median 1:21), no deaths. Toxic Volley hit 7.4 times per raider against a usual 10.2." }
+    ] },
+    { "encounterId": 50711, "name": "Battleguard Sartura", "notes": [
+      { "tone": "info", "text": "0:57 (median 1:10). Foggiie and Roguina died to Whirlwind at 0:51 and 0:53. Whirlwind hit 4.2 per raider, a little under the usual 4.7; Birkler took 21." }
+    ] },
+    { "encounterId": 50712, "name": "Fankriss the Unyielding", "notes": [
+      { "tone": "good", "text": "0:37 (best 0:33), no deaths. Tochopolvo top at 68k, Wizness 67k." }
+    ] },
+    { "encounterId": 50713, "name": "Viscidus", "notes": [
+      { "tone": "good", "text": "1:41 (median 1:56), no deaths. Poison Bolt Volley hit 12.3 per raider against a usual 16.8, and only three raiders stood in Toxin." }
+    ] },
+    { "encounterId": 50714, "name": "Princess Huhuran", "notes": [
+      { "tone": "good", "text": "0:41 (median 0:48), no deaths. 57 Poison Bolts soaked by 19 raiders, 15 Nature Protection Potions, both Frenzies tranquilized." }
+    ] },
+    { "encounterId": 50715, "name": "Twin Emperors", "notes": [
+      { "tone": "good", "text": "2:36 (median 3:54). One death, Toasteywar to Vek'nilash at the end. Gertggs top at 158k, Bagayaga 152k." }
+    ] },
+    { "encounterId": 50716, "name": "Ouro", "notes": [
+      { "tone": "bad", "text": "Pull 1 wiped at 1% after the tanks went down. See the wipe above." },
+      { "tone": "info", "text": "Pull 2: 1:55 (median 1:43). Three deaths in the last three seconds: Toasteywar, Alanakos and Eduard to Ouro's melee. Wizness top at 111k." }
+    ] },
+    { "encounterId": 50717, "name": "C'Thun", "notes": [
+      { "tone": "good", "text": "4:32 (median 5:05). Only tanks died: Macharius to an Eye Beam at 1:43 and, after Dramima's Rebirth, to a Giant Eye's Ground Rupture at 2:39, and Birkler to a Giant Claw at 3:15." },
+      { "tone": "info", "text": "47 stomach trips by ten raiders, about a third of the usual count per raider. Pwnz top at 161k." }
+    ] }
+  ]
+}

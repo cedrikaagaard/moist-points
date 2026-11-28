@@ -314,8 +314,10 @@ async function reportExtras(report, fightIDs) {
 
 // Parses for some kills. The API occasionally 500s on this one; then ask one
 // kill at a time and skip any single kill that keeps failing.
-async function rankings(code, kills) {
-  const q = `query($code: String!, $ids: [Int]!) { reportData { report(code: $code) { rankings(fightIDs: $ids) } } }`;
+// metric "hps": Warcraft Logs' default ranks healers on their damage, so healer
+// parses need their own query ranked on healing.
+async function rankings(code, kills, metric) {
+  const q = `query($code: String!, $ids: [Int]!) { reportData { report(code: $code) { rankings(fightIDs: $ids${metric ? `, playerMetric: ${metric}` : ""}) } } }`;
   try {
     return (await gql(q, { code, ids: kills })).reportData.report.rankings;
   } catch (e) {
@@ -670,11 +672,16 @@ async function buildRaid(date, part, reports, evOf, rankingsOf) {
       const snap = evOf.get(r)?.fights?.[f.id]?.grouped;
       for (const id of f.friendlyPlayers || []) if (isPlayer(id) && (!snap?.size || snap.has(actor.get(id).name))) pb.present.add(actor.get(id).name);
     }
-    // Parses: Warcraft Logs' rank % per player on each kill (dps, or hps for healers).
-    for (const rk of (x.rankings || r.rankings)?.data || []) {
+    // Parses: Warcraft Logs' rank % per player on each kill. Dps and tanks from the
+    // default rankings (damage); healers only from the healing-ranked query, since the
+    // default ranks healers on damage too.
+    const ranked = x.rankings || r.rankings;
+    const sets = [[ranked?.data, (role) => role !== "healers"], [ranked?.healers, (role) => role === "healers"]];
+    for (const [data, wanted] of sets) for (const rk of data || []) {
       if (!own.some((f) => f.id === rk.fightID)) continue;
       const pb = bossSlot(perBoss, rk.encounter?.id);
       for (const [role, group] of Object.entries(rk.roles || {})) {
+        if (!wanted(role)) continue;
         for (const c of group.characters || []) {
           if (c.rankPercent == null || pb.parses.some((x) => x.player === c.name)) continue;
           const ranked = role === "healers" ? "healer" : role === "tanks" ? "tank" : "dps";
@@ -868,13 +875,26 @@ function extrasFromEvents(report, ev, own, rankings) {
 async function reportRankings(report, kills, fightIDs) {
   if (!kills.length) return null;
   const hash = crypto.createHash("sha1").update(fightIDs.join(",")).digest("hex").slice(0, 10);
+  const x = await damageRankings(report, kills, hash);
+  return x && { ...x, healers: (await healerRankings(report, kills, hash))?.data || null };
+}
+
+async function damageRankings(report, kills, hash) {
   const old = readRaw(`fights/${report.code}-${hash}.json.gz`);
   if (old?.rankings) return old.rankings;
-  const rel = `fights/${report.code}-rankings-${hash}.json.gz`;
+  return cachedRankings(report, kills, `fights/${report.code}-rankings-${hash}.json.gz`);
+}
+
+// Same kills ranked on healing (healer-parses.mjs backfills these for older nights).
+async function healerRankings(report, kills, hash) {
+  return cachedRankings(report, kills, `fights/${report.code}-hrankings-${hash}.json.gz`, "hps");
+}
+
+async function cachedRankings(report, kills, rel, metric) {
   const stored = readRaw(rel);
   if (stored) return stored;
   if (offline) return null;
-  const x = await rankings(report.code, kills);
+  const x = await rankings(report.code, kills, metric);
   if (!x?.incomplete) writeRaw(rel, x, report); // a partial answer is used now but asked for again next run
   return x;
 }

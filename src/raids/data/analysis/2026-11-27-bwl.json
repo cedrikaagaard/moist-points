@@ -1,0 +1,59 @@
+{
+  "night": "2026-11-27-bwl",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "Blackwing Lair in 31:01 between Ahn'Qiraj and Molten Core, eight kills on eight pulls",
+  "mvp": {
+    "player": "Gertggs",
+    "headline": "the most damage on Firemaw, Ebonroc and Chromaggus, and no deaths",
+    "why": [
+      "First on Firemaw (78k), Ebonroc (65k) and Chromaggus (106k), second on Nefarian and third on Vaelastrasz, Broodlord and Flamegor",
+      "Top five on seven of the eight bosses",
+      "Also the most damage on the Twin Emperors in Ahn'Qiraj earlier that night"
+    ],
+    "also": [
+      { "player": "Orbywan", "text": "225k on Nefarian, 86k more than anyone else" },
+      { "player": "Emanuelxxion", "text": "5 Tranquilizing Shots, 2 on Flamegor and 3 on Chromaggus" },
+      { "player": "Skwisgaar", "text": "24 of the 88 Brood Afflictions cleansed on Chromaggus, the most, and 38 dispels over the raid" }
+    ]
+  },
+  "overview": [
+    "The second raid of the night, after Ahn'Qiraj. Blackwing Lair took 31:01 for eight kills on eight pulls, against a usual 47:23 and the guild's best of 28:29. Vaelastrasz went down in 0:27, one second off the guild's fastest.",
+    "Four deaths all raid: Daga to Nefarian's Shadow Flame at 0:03, and three on trash (Roguina twice, Orbywan once)."
+  ],
+  "wipes": [],
+  "wentWell": [
+    { "encounterId": 50611, "text": "Vaelastrasz in 0:27 (best 0:26, median 0:45) without a death." },
+    { "encounterId": 50613, "text": "Firemaw in 0:47 against a usual 1:39, Flame Buffet stacks at two thirds of the usual rate." },
+    { "encounterId": 50616, "text": "Chromaggus in 1:18 (median 1:54), no deaths, 88 Brood Afflictions cleansed." },
+    { "encounterId": 50617, "text": "Nefarian in 1:44 (median 2:16), one death." }
+  ],
+  "bosses": [
+    { "encounterId": 50610, "name": "Razorgore the Untamed", "notes": [
+      { "tone": "good", "text": "0:27 (median 0:28), no deaths. Daga top at 35k." },
+      { "tone": "info", "text": "Fireball Volley hit 18 raiders for 17k, where it usually hits about five." }
+    ] },
+    { "encounterId": 50611, "name": "Vaelastrasz the Corrupt", "notes": [
+      { "tone": "good", "text": "0:27, a second off the best, no deaths. Repentina got Burning Adrenaline. Raid damage 37k a second." }
+    ] },
+    { "encounterId": 50612, "name": "Broodlord Lashlayer", "notes": [
+      { "tone": "good", "text": "0:39 (median 0:50), no deaths. Tochopolvo top at 73k." }
+    ] },
+    { "encounterId": 50613, "name": "Firemaw", "notes": [
+      { "tone": "good", "text": "0:47 (median 1:39), no deaths. 8.8 Flame Buffet stacks per raider against a usual 13.2." }
+    ] },
+    { "encounterId": 50614, "name": "Ebonroc", "notes": [
+      { "tone": "good", "text": "0:51 (median 1:14), no deaths. Shadow of Ebonroc went on tanks only (Birkler 3, Macharius 2, Wellan 1)." }
+    ] },
+    { "encounterId": 50615, "name": "Flamegor", "notes": [
+      { "tone": "info", "text": "0:52 (median 1:04), no deaths. Flamegor went into Frenzy 4 times and 2 were tranquilized, both by Emanuelxxion. Fire Nova did 242k to the raid, four times the usual rate." }
+    ] },
+    { "encounterId": 50616, "name": "Chromaggus", "notes": [
+      { "tone": "good", "text": "1:18, no deaths. Afflictions cleansed by Skwisgaar 24, Phemme 19, Allipalli 15." },
+      { "tone": "info", "text": "5 Frenzies, 2 removed by Tranquilizing Shot. Roguina took all 14 breath hits." }
+    ] },
+    { "encounterId": 50617, "name": "Nefarian", "notes": [
+      { "tone": "good", "text": "1:44 (median 2:16). Daga died to Shadow Flame at 0:03, the only death. Orbywan top at 225k. Six Fear Wards (Künigünde 3)." }
+    ] }
+  ]
+}

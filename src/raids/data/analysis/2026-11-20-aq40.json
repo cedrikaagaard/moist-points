@@ -1,0 +1,63 @@
+{
+  "night": "2026-11-20-aq40",
+  "model": "Claude (Opus 5.5)",
+  "generatedAt": "2026-11-28T18:00:00Z",
+  "headline": "Ahn'Qiraj in 1:08:03 without a wipe, but a 7:46 C'Thun with 12 deaths",
+  "mvp": {
+    "player": "Gertggs",
+    "headline": "top five on damage on all nine bosses, first on four, no deaths",
+    "why": [
+      "First on the Bug Trio (100k), Fankriss, the Twin Emperors (186k) and C'Thun (216k), second on Sartura, Viscidus, Huhuran and Ouro",
+      "No deaths all raid, trash included",
+      "4 interrupts, one of them an Arcane Explosion on Skeram"
+    ],
+    "also": [
+      { "player": "Youlloveme", "text": "the most healing on seven of the nine bosses, 156k on C'Thun, almost twice the next healer" },
+      { "player": "Akinf", "text": "106k on Sartura, 43k ahead of anyone else, and 5 interrupts, the most" },
+      { "player": "Phemme", "text": "brought back Künigünde with Rebirth on C'Thun after being rezzed first" }
+    ]
+  },
+  "overview": [
+    "The first of three raids that night, before Blackwing Lair and Molten Core. Nine kills on nine pulls in 1:08:03, against a usual 1:16 and the guild's best of 51:27.",
+    "The first eight bosses took 11:03 of fighting with nine deaths. C'Thun then took 7:46, against a usual 5:05, with 12 deaths.",
+    "Trash cost 15 deaths, 10 of them to Anubisath Defenders (five to Meteor, three to Explode). Zuzul died five times on trash."
+  ],
+  "wipes": [],
+  "wentWell": [
+    { "encounterId": 50711, "text": "Sartura in 0:51 (median 1:10) without a death, Whirlwind hits at two thirds of the usual rate." },
+    { "encounterId": 50714, "text": "Huhuran in 0:40 (median 0:50), no deaths." },
+    { "encounterId": 50715, "text": "Twin Emperors with Blizzard hits at a seventh and bug explosion hits at a third of the usual rate." },
+    { "encounterId": 50713, "text": "Viscidus in 1:46 (median 1:59), no deaths, Youlloveme 98k healing." }
+  ],
+  "bosses": [
+    { "encounterId": 50709, "name": "The Prophet Skeram", "notes": [
+      { "tone": "bad", "text": "1:04 (median 1:12), 4 deaths: Labwar and Snotspat to Skeram's melee, Künigünde to Earth Shock, and Yuleblessing to Blast Wave from a mind-controlled Orbywan. 5 of 9 Arcane Explosions kicked, and the explosion hit 2.1 per raider against a usual 1.2." }
+    ] },
+    { "encounterId": 50710, "name": "Silithid Royalty", "notes": [
+      { "tone": "info", "text": "1:08 (median 1:21). Roguina died in Toxic Vapors at 0:24, the only death, after standing in them three times. Gertggs top at 100k." }
+    ] },
+    { "encounterId": 50711, "name": "Battleguard Sartura", "notes": [
+      { "tone": "good", "text": "0:51, no deaths. Akinf top at 106k." }
+    ] },
+    { "encounterId": 50712, "name": "Fankriss the Unyielding", "notes": [
+      { "tone": "good", "text": "0:42 (median 0:46), no deaths. Gertggs top at 73k." }
+    ] },
+    { "encounterId": 50713, "name": "Viscidus", "notes": [
+      { "tone": "info", "text": "1:46, no deaths. Poison Bolt Volley hit 12.7 per raider against a usual 16.9, but 13 raiders stood in Toxin (Shaaw and Mercîless 3 each)." }
+    ] },
+    { "encounterId": 50714, "name": "Princess Huhuran", "notes": [
+      { "tone": "good", "text": "0:40, no deaths, her one Frenzy tranquilized by Speldosan. Wizness top at 82k." }
+    ] },
+    { "encounterId": 50715, "name": "Twin Emperors", "notes": [
+      { "tone": "info", "text": "3:05 (median 4:03). Roguina and Orbywan died to Vek'lor's Shadow Bolts at 0:37 and 1:34. Gertggs top at 186k." }
+    ] },
+    { "encounterId": 50716, "name": "Ouro", "notes": [
+      { "tone": "info", "text": "1:47 (median 1:43). Marulock died to Sand Blast at 1:14 and Wellan to Ouro's melee at 1:33. Aurill top at 121k." }
+    ] },
+    { "encounterId": 50717, "name": "C'Thun", "notes": [
+      { "tone": "bad", "text": "7:46 against a usual 5:05. Four early deaths: Zuzul to Eye Beam at 0:38, then Dark Glare took Eriathwen, Birkler and Marulock at 0:49 and Alanakos at 1:21, against about one Dark Glare death on a usual kill." },
+      { "tone": "bad", "text": "At 2:47 one Giant Eye's Eye Beam killed four healers together: Künigünde, Phemme, Foggiie and Ennabelle. Skoomael brought Phemme back and Phemme brought Künigünde back." },
+      { "tone": "info", "text": "Later deaths: Daga to Digestive Acid in the stomach at 3:18, Eïnherjar and Eduard to Giant Claws at 4:14 and 7:07. Raid damage 7.1k a second, 76% of a usual kill." }
+    ] }
+  ]
+}
