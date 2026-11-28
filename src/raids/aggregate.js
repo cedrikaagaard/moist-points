@@ -38,6 +38,22 @@ export function aggregate(nights) {
     return p;
   };
 
+  // Main role per player: the role they parse in most often (ties go to the most recent).
+  // Best parse and parse average only count main-role parses, so an off-spec night
+  // (a healer grey-logging as dps) doesn't become their headline parse.
+  const roleCount = {};
+  for (const n of nights) for (const b of n.bosses) for (const pr of b.parses || []) {
+    const c = (roleCount[pr.player] ||= {});
+    c[pr.role] = (c[pr.role] || 0) + 1;
+    c._last = pr.role;
+  }
+  const mainRole = {};
+  for (const [name, c] of Object.entries(roleCount)) {
+    const roles = Object.keys(c).filter((r) => r !== "_last");
+    mainRole[name] = roles.reduce((a, r) => (c[r] > c[a] || (c[r] === c[a] && r === c._last) ? r : a));
+  }
+  const isMain = (pr) => pr.role === mainRole[pr.player];
+
   for (const n of nights) {
     const died = new Set(n.deaths.map((d) => d.player));
     for (const r of n.raiders) {
@@ -59,6 +75,7 @@ export function aggregate(nights) {
     }
     for (const b of n.bosses) {
       for (const pr of b.parses || []) {
+        if (!isMain(pr)) continue;
         const p = player(pr.player);
         p.parseSum += pr.pct;
         p.parseCount++;
@@ -113,6 +130,7 @@ export function aggregate(nights) {
       // Parses: each raider's best, and the raid's median per night.
       if (b.parses?.length) {
         for (const p of b.parses) {
+          if (!isMain(p)) continue;
           const best = s.bestParse[p.player];
           if (!best || p.pct > best.pct) s.bestParse[p.player] = { pct: p.pct, night: n.night, amount: p.amount, spec: p.spec, role: p.role };
         }

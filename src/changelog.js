@@ -6,6 +6,11 @@ export const REPO_URL = "https://github.com/cedrikaagaard/moist-points";
 
 export const CHANGELOG = [
   {
+    version: "2.6.33",
+    date: "2026-11-28",
+    changes: ["Best parse and parse average now only count your main role (the role you parse in most often). A healer who grey-logs one night as damage no longer gets that damage parse as their best. The same goes for each boss's \"Best parses\" list."],
+  },
+  {
     version: "2.6.32",
     date: "2026-11-16",
     changes: ["19 Oct Molten Core (\"MC-Moist Pug\") now counts as a PUG run, so it no longer affects the guild's Molten Core records and medians."],
