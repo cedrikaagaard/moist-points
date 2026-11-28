@@ -6,6 +6,11 @@ export const REPO_URL = "https://github.com/cedrikaagaard/moist-points";
 
 export const CHANGELOG = [
   {
+    version: "2.6.37",
+    date: "2026-11-28",
+    changes: ["Personal reviews for 17 Nov (Zul'Gurub, Onyxia) and 18 Nov (Naxxramas). Every guild raid from 17 to 27 Nov now has an analysis and reviews."],
+  },
+  {
     version: "2.6.36",
     date: "2026-11-28",
     changes: ["Personal reviews for 20 Nov (Ahn'Qiraj, Blackwing Lair, Molten Core). Two wording fixes in that night's analyses: Ennabelle is a mage, not a healer, and Émpala died to lava on Ragnaros."],

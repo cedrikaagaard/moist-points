@@ -1,0 +1,1300 @@
+{
+ "night": "2026-11-17-ony",
+ "zones": [
+  "Onyxia"
+ ],
+ "zoneIds": [
+  2001
+ ],
+ "date": "2026-11-17",
+ "durationMin": 6,
+ "raiders": 20,
+ "icons": {
+  "Elixir of the Mongoose": "inv_potion_32.jpg",
+  "Elixir of the Giants": "inv_potion_61.jpg",
+  "Blessed Sunfruit": "spell_holy_devotion.jpg",
+  "Blessed Sunfruit Juice": "spell_holy_layonhands.jpg",
+  "Spirit of Zanza": "inv_potion_30.jpg",
+  "Gordok Green Grog": "inv_drink_03.jpg",
+  "Increased Intellect": "inv_misc_organ_03.jpg",
+  "Greater Arcane Elixir": "inv_potion_25.jpg",
+  "Mageblood Elixir": "inv_potion_45.jpg",
+  "Juju Power": "inv_misc_monsterscales_11.jpg",
+  "Well Fed": "spell_misc_food.jpg",
+  "Kreeg's Stout Beatdown": "inv_drink_05.jpg"
+ },
+ "players": {
+  "Akinf": {
+   "stats": {
+    "class": "Mage",
+    "role": "dps",
+    "avgParse": 95,
+    "ownAvgParseBefore": 80,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 95,
+      "own": 90,
+      "best": 96,
+      "perSec": 475,
+      "rank": "4/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 3,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {
+      "food": [
+       "Increased Intellect 1/1"
+      ],
+      "elixir": [
+       "Greater Arcane Elixir 1/1",
+       "Mageblood Elixir 1/1"
+      ]
+     }
+    },
+    "used": {},
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "A",
+    "verdict": "Fourth, parse 95",
+    "summary": "Fourth on damage at 475/s, parse 95, against your usual 80. No deaths, no bad hits.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Parse 95.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Nothing major",
+      "impact": "low",
+      "text": "A clean kill."
+     }
+    ],
+    "bosses": {
+     "51084": {
+      "tone": "good",
+      "text": "Parse 95."
+     }
+    }
+   }
+  },
+  "Alanakos": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 95,
+    "ownAvgParseBefore": 64,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 95,
+      "own": 76,
+      "best": 96,
+      "perSec": 540,
+      "rank": "1/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 80,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 2,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {
+      "juju": [
+       "Juju Power 1/1"
+      ],
+      "elixir": [
+       "Elixir of the Mongoose 1/1"
+      ]
+     }
+    },
+    "used": {
+     "raid debuff: Sunder Armor": 5
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "A",
+    "verdict": "The most damage, parse 95",
+    "summary": "First on damage at 540/s, parse 95, against your usual 64. No deaths and no lava cracks.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "First, 540/s.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Nothing major",
+      "impact": "low",
+      "text": "A clean kill."
+     }
+    ],
+    "bosses": {
+     "51084": {
+      "tone": "good",
+      "text": "First."
+     }
+    }
+   }
+  },
+  "Bonjour": {
+   "stats": {
+    "class": "Paladin",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 68,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": null,
+      "own": 53,
+      "best": 53,
+      "perSec": 161,
+      "rank": "4/5 healers",
+      "healShare": 17,
+      "overheal": 33,
+      "active": 75,
+      "activeMedian": 69,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 3,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {
+     "potion: Mana Potion": 1,
+     "utility: Lay on Hands": 1
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "B-",
+    "verdict": "Fourth healer, two Flame Lashes dispelled",
+    "summary": "Fourth of five healers with 17% of the healing and low overheal (33%). Dispelled 2 Flame Lashes. Feared twice, one lava crack.",
+    "good": [
+     {
+      "title": "Overheal",
+      "text": "33%, the lowest of the healers.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lava cracks",
+      "impact": "low",
+      "boss": 51084,
+      "text": "One hit."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Cokedog": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 85,
+    "ownAvgParseBefore": 68,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 85,
+      "own": 50,
+      "best": 50,
+      "perSec": 414,
+      "rank": "7/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 62,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 1,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {
+      "juju": [
+       "Juju Power 1/1"
+      ]
+     }
+    },
+    "used": {
+     "potion: Great Rage Potion": 1,
+     "raid debuff: Sunder Armor": 5
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "B",
+    "verdict": "Seventh, parse 85",
+    "summary": "Seventh on damage, 414/s, parse 85 against your usual 68. One lava crack, feared once.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Parse 85.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lava cracks",
+      "impact": "low",
+      "boss": 51084,
+      "text": "One hit."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Donatelios": {
+   "stats": {
+    "class": "Warlock",
+    "role": "dps",
+    "avgParse": 91,
+    "ownAvgParseBefore": 72,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 91,
+      "own": 91,
+      "best": 97,
+      "perSec": 463,
+      "rank": "5/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 82,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {
+     "potion: Major Healthstone": 1,
+     "raid debuff: Curse of the Elements": 1,
+     "raid debuff: Curse of Shadow": 4
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "A-",
+    "verdict": "Fifth, parse 91",
+    "summary": "Fifth on damage at 463/s, parse 91 against your usual 72. Caught in front of Onyxia once.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Parse 91.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Position",
+      "impact": "low",
+      "boss": 51084,
+      "text": "Stood in front of Onyxia once."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Dramima": {
+   "stats": {
+    "class": "Druid",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 65,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": null,
+      "own": 30,
+      "best": 30,
+      "perSec": 128,
+      "rank": "5/5 healers",
+      "healShare": 13,
+      "overheal": 59,
+      "active": 53,
+      "activeMedian": 69,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 3,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {
+     "utility: Innervate": 1,
+     "raid debuff: Faerie Fire": 8
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "C",
+    "verdict": "Last of five healers",
+    "summary": "Last of the healers with 13% of the healing and 59% overheal. Feared twice. No deaths.",
+    "good": [
+     {
+      "title": "No deaths",
+      "text": "Through the whole fight."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Healing share",
+      "impact": "medium",
+      "boss": 51084,
+      "text": "Last of the healers, 59% overheal."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Emanuelxxion": {
+   "stats": {
+    "class": "Hunter",
+    "role": "dps",
+    "avgParse": 84,
+    "ownAvgParseBefore": 50,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 84,
+      "own": null,
+      "best": null,
+      "perSec": 363,
+      "rank": "10/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 69,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {
+     "raid debuff: Hunter's Mark": 6
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "B",
+    "verdict": "Parse 84 against your usual 50",
+    "summary": "Tenth on damage at 363/s, parse 84 against your usual 50. Feared twice. No deaths.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Parse 84.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Placing",
+      "impact": "low",
+      "boss": 51084,
+      "text": "Tenth of 14."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Fenhira": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 69,
+    "ownAvgParseBefore": 51,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 69,
+      "own": 49,
+      "best": 49,
+      "perSec": 334,
+      "rank": "11/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 61,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {
+     "raid debuff: Sunder Armor": 6,
+     "raid debuff: Demoralizing Shout": 1
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "C+",
+    "verdict": "11th, parse 69",
+    "summary": "11th on damage at 334/s, parse 69 against your usual 51. No deaths, no bad hits.",
+    "good": [
+     {
+      "title": "Clean",
+      "text": "No lava cracks, no fears logged."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Damage",
+      "impact": "medium",
+      "boss": 51084,
+      "text": "11th of 14."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Fluffycatto": {
+   "stats": {
+    "class": "Rogue",
+    "role": "dps",
+    "avgParse": 96,
+    "ownAvgParseBefore": 70,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 96,
+      "own": 86,
+      "best": 90,
+      "perSec": 510,
+      "rank": "2/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 60,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 2,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {
+      "elixir": [
+       "Elixir of the Giants 1/1"
+      ],
+      "food": [
+       "Blessed Sunfruit 1/1"
+      ]
+     }
+    },
+    "used": {
+     "raid debuff: Expose Armor": 3
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "A",
+    "verdict": "Second, parse 96",
+    "summary": "Second on damage at 510/s, parse 96 against your usual 70. No deaths, no bad hits.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Second, parse 96.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Nothing major",
+      "impact": "low",
+      "text": "A clean kill."
+     }
+    ],
+    "bosses": {
+     "51084": {
+      "tone": "good",
+      "text": "Parse 96."
+     }
+    }
+   }
+  },
+  "Furiously": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 27,
+    "ownAvgParseBefore": null,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 27,
+      "own": null,
+      "best": null,
+      "perSec": 197,
+      "rank": "14/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 64,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {},
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "F",
+    "verdict": "Last on damage, parse 27",
+    "summary": "Last of 14 on damage at 197/s, parse 27. Feared once.",
+    "good": [
+     {
+      "title": "No deaths",
+      "text": "Alive at the end."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Damage",
+      "impact": "high",
+      "boss": 51084,
+      "text": "Last, 197/s."
+     }
+    ],
+    "bosses": {
+     "51084": {
+      "tone": "bad",
+      "text": "Last."
+     }
+    }
+   }
+  },
+  "Künigünde": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 69,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": null,
+      "own": 52,
+      "best": 77,
+      "perSec": 221,
+      "rank": "2/5 healers",
+      "healShare": 23,
+      "overheal": 56,
+      "active": 62,
+      "activeMedian": 69,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 3,
+     "roleMedian": 3,
+     "pulls": 1,
+     "groups": {
+      "drink": [
+       "Gordok Green Grog 1/1",
+       "Kreeg's Stout Beatdown 1/1"
+      ],
+      "food": [
+       "Well Fed 1/1"
+      ]
+     }
+    },
+    "used": {
+     "utility: Fear Ward": 2,
+     "utility: Power Infusion": 1,
+     "potion: Mana Potion": 1
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "B+",
+    "verdict": "Second healer, 23% of the healing",
+    "summary": "Second of the healers with 23% of the healing. One Flame Lash dispelled, one lava crack. No deaths.",
+    "good": [
+     {
+      "title": "Healing",
+      "text": "Second of the healers, 23%.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lava cracks",
+      "impact": "low",
+      "boss": 51084,
+      "text": "One hit."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Macharius": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 88,
+    "ownAvgParseBefore": 37,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 88,
+      "own": 50,
+      "best": 90,
+      "perSec": 350,
+      "rank": "1/1 tanks",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 85,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {
+     "raid debuff: Sunder Armor": 13
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "A-",
+    "verdict": "Tanked Onyxia, parse 88",
+    "summary": "Tanked Onyxia alone, parse 88. No deaths.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Solo tank, parse 88.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Nothing major",
+      "impact": "low",
+      "text": "A clean tank."
+     }
+    ],
+    "bosses": {
+     "51084": {
+      "tone": "good",
+      "text": "Parse 88."
+     }
+    }
+   }
+  },
+  "Marulock": {
+   "stats": {
+    "class": "Warlock",
+    "role": "dps",
+    "avgParse": 69,
+    "ownAvgParseBefore": 49,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 69,
+      "own": 77,
+      "best": 82,
+      "perSec": 316,
+      "rank": "12/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 90,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 1,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {
+      "food": [
+       "Blessed Sunfruit Juice 1/1"
+      ]
+     }
+    },
+    "used": {
+     "raid debuff: Curse of the Elements": 1,
+     "raid debuff: Curse of Recklessness": 7
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "C",
+    "verdict": "12th, parse 69",
+    "summary": "12th of 14 on damage at 316/s, parse 69 against your usual 49. Feared twice. No deaths.",
+    "good": [
+     {
+      "title": "Average",
+      "text": "Parse 69, above your usual."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Damage",
+      "impact": "medium",
+      "boss": 51084,
+      "text": "12th of 14."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Orbywan": {
+   "stats": {
+    "class": "Mage",
+    "role": "dps",
+    "avgParse": 95,
+    "ownAvgParseBefore": 61,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 95,
+      "own": 87,
+      "best": 87,
+      "perSec": 455,
+      "rank": "6/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 91,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 1,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {
+      "zanza": [
+       "Spirit of Zanza 1/1"
+      ]
+     }
+    },
+    "used": {
+     "potion: Mana Potion": 2
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "A",
+    "verdict": "Sixth, parse 95",
+    "summary": "Sixth on damage at 455/s, parse 95 against your usual 61. No deaths, no bad hits.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Parse 95.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Nothing major",
+      "impact": "low",
+      "text": "A clean kill."
+     }
+    ],
+    "bosses": {
+     "51084": {
+      "tone": "good",
+      "text": "Parse 95."
+     }
+    }
+   }
+  },
+  "Repentina": {
+   "stats": {
+    "class": "Paladin",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 71,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": null,
+      "own": 45,
+      "best": 64,
+      "perSec": 239,
+      "rank": "1/5 healers",
+      "healShare": 25,
+      "overheal": 39,
+      "active": 86,
+      "activeMedian": 69,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 3,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {},
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "A-",
+    "verdict": "Top healer, 3 Flame Lashes dispelled",
+    "summary": "First of the healers with 25% of the healing and 39% overheal. Dispelled 3 Flame Lashes. Feared twice. No deaths.",
+    "good": [
+     {
+      "title": "Healing",
+      "text": "First of the healers, 25%.",
+      "boss": 51084
+     },
+     {
+      "title": "Dispels",
+      "text": "3 Flame Lashes."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Fears",
+      "impact": "low",
+      "boss": 51084,
+      "text": "Feared twice."
+     }
+    ],
+    "bosses": {
+     "51084": {
+      "tone": "good",
+      "text": "First of the healers."
+     }
+    }
+   }
+  },
+  "Roguina": {
+   "stats": {
+    "class": "Rogue",
+    "role": "dps",
+    "avgParse": 41,
+    "ownAvgParseBefore": 23,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 41,
+      "own": 30,
+      "best": 30,
+      "perSec": 251,
+      "rank": "13/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 68,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {},
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "D",
+    "verdict": "13th, parse 41, two lava cracks",
+    "summary": "13th of 14 on damage at 251/s, parse 41 against your usual 23. Two lava cracks and two fears.",
+    "good": [
+     {
+      "title": "Parse",
+      "text": "41, above your usual 23."
+     }
+    ],
+    "fix": [
+     {
+      "title": "Damage",
+      "impact": "high",
+      "boss": 51084,
+      "text": "13th of 14."
+     },
+     {
+      "title": "Lava cracks",
+      "impact": "low",
+      "boss": 51084,
+      "text": "Two hits."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Whorm": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 83,
+    "ownAvgParseBefore": 63,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 83,
+      "own": 68,
+      "best": 74,
+      "perSec": 404,
+      "rank": "8/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 72,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {
+     "utility: Challenging Shout": 1,
+     "raid debuff: Sunder Armor": 4
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "B",
+    "verdict": "Eighth, parse 83",
+    "summary": "Eighth on damage at 404/s, parse 83 against your usual 63. Two lava cracks. No deaths.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Parse 83.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lava cracks",
+      "impact": "low",
+      "boss": 51084,
+      "text": "Two hits."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Wizness": {
+   "stats": {
+    "class": "Mage",
+    "role": "dps",
+    "avgParse": 96,
+    "ownAvgParseBefore": 82,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 96,
+      "own": 97,
+      "best": 97,
+      "perSec": 510,
+      "rank": "3/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 85,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {},
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "A",
+    "verdict": "Third, parse 96",
+    "summary": "Third on damage at 510/s, parse 96 against your usual 82. Two lava cracks. No deaths.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Third, parse 96.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lava cracks",
+      "impact": "low",
+      "boss": 51084,
+      "text": "Two hits."
+     }
+    ],
+    "bosses": {
+     "51084": {
+      "tone": "good",
+      "text": "Parse 96."
+     }
+    }
+   }
+  },
+  "Wrenn": {
+   "stats": {
+    "class": "Warrior",
+    "role": "dps",
+    "avgParse": 82,
+    "ownAvgParseBefore": 49,
+    "raidMedianParse": 85,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": 82,
+      "own": 28,
+      "best": 95,
+      "perSec": 399,
+      "rank": "9/14 dps",
+      "healShare": null,
+      "overheal": null,
+      "active": 82,
+      "activeMedian": 80,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 2,
+     "roleMedian": 2,
+     "pulls": 1,
+     "groups": {
+      "drink": [
+       "Gordok Green Grog 1/1"
+      ],
+      "food": [
+       "Well Fed 1/1"
+      ]
+     }
+    },
+    "used": {
+     "utility: Challenging Shout": 1,
+     "raid debuff: Sunder Armor": 10,
+     "raid debuff: Demoralizing Shout": 1
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "B",
+    "verdict": "Ninth, parse 82",
+    "summary": "Ninth on damage at 399/s, parse 82 against your usual 49. One lava crack. No deaths.",
+    "good": [
+     {
+      "title": "Onyxia",
+      "text": "Parse 82.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lava cracks",
+      "impact": "low",
+      "boss": 51084,
+      "text": "One hit."
+     }
+    ],
+    "bosses": {}
+   }
+  },
+  "Yuleblessing": {
+   "stats": {
+    "class": "Priest",
+    "role": "healer",
+    "avgParse": null,
+    "ownAvgParseBefore": 68,
+    "raidMedianParse": null,
+    "bosses": [
+     {
+      "id": 51084,
+      "name": "Onyxia",
+      "parse": null,
+      "own": 29,
+      "best": 74,
+      "perSec": 218,
+      "rank": "3/5 healers",
+      "healShare": 23,
+      "overheal": 40,
+      "active": 69,
+      "activeMedian": 69,
+      "deaths": 0
+     }
+    ],
+    "deaths": [],
+    "consumes": {
+     "perPull": 0,
+     "roleMedian": 3,
+     "pulls": 1,
+     "groups": {}
+    },
+    "used": {
+     "utility: Fear Ward": 4,
+     "utility: Power Infusion": 1
+    },
+    "worldBuffs": []
+   },
+   "review": {
+    "model": "Claude (Opus 5.5)",
+    "generatedAt": "2026-11-28T15:22:26.632Z",
+    "grade": "B+",
+    "verdict": "Third healer, 23% of the healing",
+    "summary": "Third of the healers with 23% of the healing and 40% overheal. One lava crack. No deaths.",
+    "good": [
+     {
+      "title": "Healing",
+      "text": "Third of the healers, 23%.",
+      "boss": 51084
+     }
+    ],
+    "fix": [
+     {
+      "title": "Lava cracks",
+      "impact": "low",
+      "boss": 51084,
+      "text": "One hit."
+     }
+    ],
+    "bosses": {}
+   }
+  }
+ }
+}

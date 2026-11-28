@@ -44,7 +44,7 @@
       { "tone": "info", "text": "Osinir died to Thaddius' melee at 1:35, the only death. The log credits Osinir with 1.1M on the fight, most likely the fire mages' shared Ignite, which counts for its owner; Ignite threat is the usual reason a mage gets hit by the boss." }
     ] },
     { "encounterId": 51113, "name": "Instructor Razuvious", "notes": [ { "tone": "good", "text": "1:42 (median 1:50), no deaths. Mornie and Yulefuel controlled the Understudies." } ] },
-    { "encounterId": 51109, "name": "Gothik the Harvester", "notes": [ { "tone": "info", "text": "5:08. Mercîless died to a Spectral Horse at 3:42 and Apoutchou to a Spectral Death Knight's Arcane Explosion at 3:52; Evábaum brought Apoutchou back with Rebirth. Woness healed 113k." } ] },
+    { "encounterId": 51109, "name": "Gothik the Harvester", "notes": [ { "tone": "info", "text": "5:08. Mercîless died to a Spectral Horse at 3:42 and Apoutchou to a Spectral Trainee's Arcane Explosion at 3:52; Evábaum brought Apoutchou back with Rebirth. Woness healed 113k." } ] },
     { "encounterId": 51121, "name": "The Four Horsemen", "notes": [ { "tone": "good", "text": "3:53 (best 3:43, median 5:13), no deaths. Utzemekanism top at 166k." } ] },
     { "encounterId": 51117, "name": "Noth the Plaguebringer", "notes": [ { "tone": "good", "text": "1:08, no deaths. 20 curses removed (Orbywan 5, Paiyro 4)." } ] },
     { "encounterId": 51112, "name": "Heigan the Unclean", "notes": [ { "tone": "info", "text": "1:12 (median 1:27). Birkler died to Heigan's melee at 1:03, the only death. 35 Decrepit Fevers cured, Favorite 13." } ] },
